@@ -1,0 +1,474 @@
+/* ========================================
+   UniPayGestion - Academic Year CSS
+   Design Moderne - 100% Compatible JavaFX
+   ======================================== */
+
+/* ========================================
+   ROOT & BACKGROUND
+   ======================================== */
+
+
+/* ========================================
+   HEADER SECTION
+   ======================================== */
+
+.header-section {
+    -fx-background-color: linear-gradient(to bottom, #2196F3, #1976D2);
+    -fx-padding: 20 30 20 30;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 15, 0, 0, 3);
+}
+
+.header-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0, 0, 2);
+}
+
+.header-subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: rgba(255, 255, 255, 0.9);
+}
+
+/* ========================================
+   SCROLLPANE & SPLIT PANE
+   ======================================== */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.split-pane {
+    -fx-background-color: transparent;
+}
+
+.split-pane > .split-pane-divider {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-padding: 0 2 0 2;
+}
+
+/* ========================================
+   LEFT PANEL - YEARS LIST
+   ======================================== */
+
+.years-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 20;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 25, 0, 0, 8);
+}
+
+.section-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3436;
+}
+
+/* ========================================
+   TABLE STYLING
+   ======================================== */
+
+.table-view {
+    -fx-background-color: transparent;
+    -fx-background-radius: 15;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 15 15 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: #e9ecef;
+    -fx-padding: 12 10 12 10;
+}
+
+.table-view .column-header .label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #636e72;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #f1f3f5;
+    -fx-cell-size: 45;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: rgba(255, 107, 107, 0.05);
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: rgba(255, 107, 107, 0.12);
+    -fx-text-fill: #2d3436;
+}
+
+.table-view .table-cell {
+    -fx-padding: 10 10 10 10;
+    -fx-font-size: 13px;
+    -fx-text-fill: #2d3436;
+}
+
+/* ========================================
+   BUTTONS
+   ======================================== */
+
+/* Primary Buttons */
+.button {
+    -fx-background-color: linear-gradient(to bottom right, #FF6B6B 0%, #FF8E53 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 10 20 10 20;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.4), 10, 0, 0, 3);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #ff5252 0%, #ff7043 100%);
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.6), 12, 0, 0, 5);
+}
+
+.button:disabled {
+    -fx-background-color: #e9ecef;
+    -fx-text-fill: #adb5bd;
+    -fx-effect: none;
+    -fx-opacity: 0.6;
+}
+
+/* Secondary Button Style */
+.secondary-button {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #FF6B6B;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 10 20 10 20;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-border-color: #e9ecef;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 2);
+}
+
+.secondary-button:hover {
+    -fx-background-color: #FF6B6B;
+    -fx-text-fill: white;
+    -fx-border-color: #FF6B6B;
+}
+
+/* Warning Button */
+.warning-button {
+    -fx-background-color: linear-gradient(to bottom right, #ffa502 0%, #ff6348 100%);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(255, 165, 2, 0.4), 10, 0, 0, 3);
+}
+
+.warning-button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #ff8c00 0%, #ff5230 100%);
+}
+
+/* Danger Button */
+.danger-button {
+    -fx-background-color: linear-gradient(to bottom right, #ff4757 0%, #ff6b81 100%);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(255, 71, 87, 0.4), 10, 0, 0, 3);
+}
+
+.danger-button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #ff3838 0%, #ff5268 100%);
+}
+
+/* Success Button */
+.success-button {
+    -fx-background-color: linear-gradient(to bottom right, #00d2d3 0%, #00b894 100%);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 210, 211, 0.4), 10, 0, 0, 3);
+}
+
+.success-button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #00b8b9 0%, #009e7b 100%);
+}
+
+/* ========================================
+   RIGHT PANEL - DETAILS
+   ======================================== */
+
+.details-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 20;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 25, 0, 0, 8);
+}
+
+/* ========================================
+   GRID PANE - DETAILS
+   ======================================== */
+
+.details-grid {
+    -fx-hgap: 15;
+    -fx-vgap: 12;
+    -fx-padding: 15 0 15 0;
+}
+
+.detail-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #636e72;
+}
+
+.detail-value {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2d3436;
+    -fx-font-weight: 500;
+}
+
+.detail-value-highlight {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FF6B6B;
+}
+
+/* ========================================
+   TAB PANE
+   ======================================== */
+
+.tab-pane {
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab-header-area {
+    -fx-background-color: #f8f9fa;
+    -fx-padding: 0;
+    -fx-background-radius: 12 12 0 0;
+}
+
+.tab-pane .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10 10 0 0;
+    -fx-padding: 12 20 12 20;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #636e72;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #FF6B6B;
+    -fx-border-width: 0 0 3 0;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #FF6B6B;
+}
+
+.tab-pane .tab:hover {
+    -fx-background-color: rgba(255, 107, 107, 0.05);
+}
+
+.tab-pane .tab-content-area {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 0 0 12 12;
+    -fx-padding: 15;
+}
+
+/* ========================================
+   STATUS LABELS
+   ======================================== */
+
+.status-active {
+    -fx-text-fill: #00b894;
+    -fx-font-weight: bold;
+}
+
+.status-closed {
+    -fx-text-fill: #636e72;
+    -fx-font-weight: bold;
+}
+
+.status-upcoming {
+    -fx-text-fill: #0984e3;
+    -fx-font-weight: bold;
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+
+.footer-section {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-padding: 12 30 12 30;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 15, 0, 0, -3);
+}
+
+.footer-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #636e72;
+}
+
+.status-ready {
+    -fx-text-fill: #00b894;
+    -fx-font-weight: 600;
+}
+
+/* ========================================
+   SEPARATOR
+   ======================================== */
+
+.separator {
+    -fx-background-color: #e9ecef;
+}
+
+.separator .line {
+    -fx-background-color: #e9ecef;
+}
+
+/* ========================================
+   SCROLLBAR STYLING
+   ======================================== */
+
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 8;
+}
+
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-background-radius: 8;
+}
+
+.scroll-bar:vertical .thumb:hover,
+.scroll-bar:horizontal .thumb:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.5);
+}
+
+.scroll-bar > .increment-button,
+.scroll-bar > .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar:vertical > .increment-button > .increment-arrow,
+.scroll-bar:vertical > .decrement-button > .decrement-arrow,
+.scroll-bar:horizontal > .increment-button > .increment-arrow,
+.scroll-bar:horizontal > .decrement-button > .decrement-arrow {
+    -fx-background-color: transparent;
+}
+
+/* ========================================
+   HBOX BUTTON CONTAINERS
+   ======================================== */
+
+.button-container {
+    -fx-spacing: 8;
+    -fx-alignment: CENTER_RIGHT;
+    -fx-padding: 10 0 0 0;
+}
+
+/* ========================================
+   LABELS & TEXT
+   ======================================== */
+
+.label {
+    -fx-text-fill: #2d3436;
+    -fx-font-size: 13px;
+}
+
+.placeholder-text {
+    -fx-text-fill: #adb5bd;
+    -fx-font-size: 14px;
+    -fx-font-style: italic;
+}
+
+/* ========================================
+   FOCUS EFFECTS
+   ======================================== */
+
+.button:focused,
+.table-view:focused {
+    -fx-border-width: 2;
+    -fx-border-color: #FF6B6B;
+}
+
+/* ========================================
+   CALENDAR TAB (Placeholder)
+   ======================================== */
+
+.calendar-placeholder {
+    -fx-padding: 40;
+    -fx-alignment: CENTER;
+}
+
+.calendar-placeholder-text {
+    -fx-font-size: 16px;
+    -fx-text-fill: #adb5bd;
+    -fx-font-style: italic;
+}
+
+/* ========================================
+   SPLIT PANE CUSTOM STYLING
+   ======================================== */
+
+.split-pane-divider {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-padding: 0 1 0 1;
+}
+
+/* ========================================
+   VBOX CONTAINERS
+   ======================================== */
+
+.content-container {
+    -fx-spacing: 15;
+    -fx-padding: 20;
+}
+
+/* ========================================
+   PERIOD & HOLIDAY SPECIFIC STYLES
+   ======================================== */
+
+.period-amount {
+    -fx-font-weight: bold;
+    -fx-text-fill: #FF6B6B;
+}
+
+.period-due-date {
+    -fx-text-fill: #ffa502;
+    -fx-font-weight: 600;
+}
+
+.holiday-type-official {
+    -fx-text-fill: #0984e3;
+    -fx-font-weight: 600;
+}
+
+.holiday-type-school {
+    -fx-text-fill: #00b894;
+    -fx-font-weight: 600;
+}
+
+/* ========================================
+   REGION SPACER
+   ======================================== */
+
+.region {
+    -fx-background-color: transparent;
+}

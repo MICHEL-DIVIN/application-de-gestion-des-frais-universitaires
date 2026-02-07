@@ -1,0 +1,512 @@
+/* ════════════════════════════════════════════════════════════════════════════
+   UNIPAY GESTION - THEME PROFESSIONNEL & INSTITUTIONNEL
+   Design: Crystal/Mirror Effect avec gradient moderne
+   ════════════════════════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   COULEURS & VARIABLES DE THÈME
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.root {
+    /* Palette principale */
+    -primary-color: #2563eb;           /* Bleu professionnel */
+    -primary-dark: #1e40af;            /* Bleu foncé */
+    -primary-light: #3b82f6;           /* Bleu clair */
+    
+    /* Couleurs secondaires */
+    -secondary-color: #10b981;         /* Vert succès */
+    -secondary-dark: #059669;          /* Vert foncé */
+    
+    /* Couleurs de warning */
+    -warning-color: #f59e0b;           /* Orange warning */
+    -danger-color: #ef4444;            /* Rouge danger */
+    
+    /* Neutres */
+    -bg-light: #f8fafc;                /* Arrière-plan très clair */
+    -bg-white: #ffffff;                /* Blanc pur */
+    -bg-dark: #1e293b;                 /* Gris très foncé */
+    -text-dark: #1f2937;               /* Texte foncé */
+    -text-light: #6b7280;              /* Texte clair */
+    -border-color: #e2e8f0;            /* Bordure légère */
+    -shadow-color: rgba(0, 0, 0, 0.08);
+    -shadow-color-dark: rgba(0, 0, 0, 0.15);
+    
+    /* Effets */
+    -glass-blur: 10px;
+    -glass-opacity: 0.7;
+    
+    /* Typo */
+    -font-primary: 'Segoe UI', 'Helvetica Neue', sans-serif;
+    -font-size-sm: 12px;
+    -font-size-base: 14px;
+    -font-size-lg: 16px;
+    -font-size-xl: 18px;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   PANE RACINE
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.root-pane {
+    -fx-background-color: -bg-light;
+    -fx-font-family: -font-primary;
+}
+
+/* Avec image de fond (décommenter pour utiliser) */
+.root-pane.with-background {
+    -fx-background-image: url('file:///path/to/image.png');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   EFFET CRYSTAL/MIROIR - STYLE GLASSMORPHISM
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.glass-container {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 15, 0.5, 0, 8);
+    /* Effet cristal/miroir */
+    -fx-padding: 0;
+}
+
+.glass-container:focused {
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.25), 20, 0.5, 0, 10);
+}
+
+.glass-card {
+    -fx-background-color: rgba(255, 255, 255, 0.80);
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(255, 255, 255, 0.5);
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 12, 0.5, 0, 6);
+    -fx-padding: 0;
+}
+
+.glass-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 16, 0.6, 0, 8);
+    -fx-background-color: rgba(255, 255, 255, 0.92);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   GRADIENT & BACKGROUND
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.gradient-primary {
+    -fx-background-color: linear-gradient(to right, -primary-color, -primary-light);
+}
+
+.gradient-secondary {
+    -fx-background-color: linear-gradient(to right, -secondary-color, #34d399);
+}
+
+.gradient-dark {
+    -fx-background-color: linear-gradient(135deg, -bg-dark, #334155);
+}
+
+.header-background {
+    -fx-background-color: 
+        linear-gradient(180deg, 
+            -primary-color 0%, 
+            -primary-dark 100%);
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   BOUTONS
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.button {
+    -fx-padding: 10 20 10 20;
+    -fx-font-size: -font-size-base;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-background-color: -primary-color;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 5, 0.5, 0, 2);
+    -fx-border-radius: 6;
+    -fx-border-width: 0;
+}
+
+.button:hover {
+    -fx-background-color: -primary-dark;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.3), 8, 0.6, 0, 4);
+}
+
+.button:pressed {
+    -fx-opacity: 0.9;
+    -fx-padding: 11 19 9 21;
+}
+
+/* Variantes de boutons */
+.btn-primary {
+    -fx-background-color: -primary-color;
+}
+
+.btn-primary:hover {
+    -fx-background-color: -primary-dark;
+}
+
+.btn-secondary {
+    -fx-background-color: -secondary-color;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: -secondary-dark;
+}
+
+.btn-danger {
+    -fx-background-color: -danger-color;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #dc2626;
+}
+
+.btn-outline {
+    -fx-background-color: transparent;
+    -fx-text-fill: -primary-color;
+    -fx-border-color: -primary-color;
+    -fx-border-radius: 6;
+    -fx-border-width: 2;
+}
+
+.btn-outline:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.08);
+}
+
+.btn-icon {
+    -fx-background-radius: 50;
+    -fx-padding: 12;
+    -fx-font-size: 16;
+    -fx-min-width: 44;
+    -fx-min-height: 44;
+    -fx-background-color: rgba(37, 99, 235, 0.1);
+    -fx-text-fill: -primary-color;
+}
+
+.btn-icon:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.2);
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   INPUTS & FIELDS
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.text-field, .password-field, .combo-box, .date-picker {
+    -fx-padding: 12 16 12 16;
+    -fx-font-size: -font-size-base;
+    -fx-font-family: -font-primary;
+    -fx-background-color: -bg-white;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-text-fill: -text-dark;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 3, 0.5, 0, 1);
+    -fx-prompt-text-fill: derive(-text-light, 30%);
+}
+
+.text-field:focused, .password-field:focused, 
+.combo-box:focused, .date-picker:focused {
+    -fx-background-color: -bg-white;
+    -fx-border-color: -primary-color;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.2), 8, 0.6, 0, 3);
+    -fx-padding: 11 15 11 15;
+}
+
+.text-area {
+    -fx-padding: 12;
+    -fx-font-size: -font-size-base;
+    -fx-font-family: -font-primary;
+    -fx-background-color: -bg-white;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-control-inner-background: -bg-white;
+    -fx-text-fill: -text-dark;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 3, 0.5, 0, 1);
+}
+
+.text-area:focused {
+    -fx-border-color: -primary-color;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.2), 8, 0.6, 0, 3);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   LABELS & TEXT
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.label {
+    -fx-text-fill: -text-dark;
+    -fx-font-family: -font-primary;
+    -fx-font-size: -font-size-base;
+}
+
+.label-title {
+    -fx-text-fill: -text-dark;
+    -fx-font-size: -font-size-lg;
+    -fx-font-weight: bold;
+}
+
+.label-subtitle {
+    -fx-text-fill: -text-light;
+    -fx-font-size: -font-size-sm;
+}
+
+.label-small {
+    -fx-text-fill: -text-light;
+    -fx-font-size: 12;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   TABLES
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.table-view {
+    -fx-background-color: -bg-white;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0.5, 0, 4);
+}
+
+.table-view .column-header {
+    -fx-background-color: linear-gradient(to bottom, #f3f4f6, #e5e7eb);
+    -fx-border-color: -border-color;
+    -fx-border-width: 0 0 1.5 0;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text-dark;
+}
+
+.table-view .column-header:hover {
+    -fx-background-color: linear-gradient(to bottom, #e5e7eb, #d1d5db);
+}
+
+.table-row-cell {
+    -fx-background-color: -bg-white;
+    -fx-border-color: -border-color;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 8;
+    -fx-text-fill: -text-dark;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: -bg-light;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: rgba(37, 99, 235, 0.1);
+    -fx-text-fill: -text-dark;
+}
+
+.table-row-cell:selected:focused {
+    -fx-background-color: rgba(37, 99, 235, 0.2);
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   CARDS & CONTAINERS
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.card {
+    -fx-background-color: -bg-white;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0.5, 0, 4);
+    -fx-padding: 20;
+}
+
+.card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 12, 0.6, 0, 6);
+}
+
+.card.glass {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-border-color: rgba(255, 255, 255, 0.5);
+}
+
+.info-panel {
+    -fx-background-color: rgba(59, 130, 246, 0.05);
+    -fx-border-color: rgba(59, 130, 246, 0.2);
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-padding: 15;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   STATUTS & BADGES
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.status-badge {
+    -fx-padding: 6 12 6 12;
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+    -fx-font-size: 11;
+    -fx-text-alignment: center;
+}
+
+.status-uptodate {
+    -fx-background-color: rgba(16, 185, 129, 0.15);
+    -fx-text-fill: -secondary-dark;
+}
+
+.status-late {
+    -fx-background-color: rgba(245, 158, 11, 0.15);
+    -fx-text-fill: #b45309;
+}
+
+.status-unpaid {
+    -fx-background-color: rgba(239, 68, 68, 0.15);
+    -fx-text-fill: #991b1b;
+}
+
+.status-pending {
+    -fx-background-color: rgba(59, 130, 246, 0.15);
+    -fx-text-fill: -primary-dark;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   PROGRESS BARS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.progress-bar {
+    -fx-padding: 5;
+    -fx-background-color: -bg-light;
+    -fx-background-radius: 10;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 10;
+}
+
+.progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, -primary-color, -primary-light);
+    -fx-background-radius: 10;
+    -fx-padding: 0;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   SEPARATORS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.separator {
+    -fx-border-color: -border-color;
+    -fx-padding: 0;
+}
+
+.separator:vertical {
+    -fx-border-width: 1 0 0 0;
+}
+
+.separator:horizontal {
+    -fx-border-width: 0 0 1 0;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   SCROLLBARS
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: -primary-color;
+    -fx-background-radius: 5;
+    -fx-opacity: 0.7;
+    -fx-padding: 0.25em;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-opacity: 1;
+}
+
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   TOOLTIPS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.tooltip {
+    -fx-background-color: -bg-dark;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: -font-size-sm;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0.5, 0, 4);
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   EFFET MIROIR/RÉFLEXION (Bonus)
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.mirror-effect {
+    -fx-background-color: 
+        linear-gradient(to bottom, 
+            rgba(255, 255, 255, 0.3) 0%,
+            rgba(255, 255, 255, 0) 50%,
+            rgba(0, 0, 0, 0) 100%);
+}
+
+.reflect-top {
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.4), 10, 0.5, 0, -5);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   ANIMATIONS (Effet de transition)
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.fade-in {
+    -fx-opacity: 0;
+}
+
+.list-view {
+    -fx-background-color: -bg-white;
+    -fx-border-color: -border-color;
+    -fx-border-radius: 6;
+}
+
+.list-cell {
+    -fx-background-color: -bg-white;
+    -fx-padding: 10;
+    -fx-text-fill: -text-dark;
+    -fx-border-color: -border-color;
+    -fx-border-width: 0 0 1 0;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: rgba(37, 99, 235, 0.1);
+}
+
+.list-cell:filled:selected:focused {
+    -fx-background-color: rgba(37, 99, 235, 0.2);
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   RESPONSIVITÉ & MEDIA
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+/* Petits écrans */
+@media (max-width: 1024) {
+    .button {
+        -fx-padding: 8 16 8 16;
+        -fx-font-size: 12;
+    }
+    
+    .card {
+        -fx-padding: 15;
+    }
+}

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import java.net.URL?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.unipay.controller.ClassStatisticsController">
+    
+    <stylesheets>
+        <URL value="@/css/main-style.css"/>
+        <URL value="@/css/management-style.css"/>
+        <URL value="@/css/dialog-styles.css"/>
+    </stylesheets>
+
+    <top>
+        <VBox styleClass="dialog-header" spacing="4">
+            <Label text="Statistiques de Paiement" styleClass="title"/>
+            <Label fx:id="classNameLabel" text="Classe" styleClass="subtitle"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20" style="-fx-padding: 20;">
+            <!-- Statistiques principales -->
+            <GridPane hgap="20" vgap="15">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="25"/>
+                    <ColumnConstraints percentWidth="25"/>
+                    <ColumnConstraints percentWidth="25"/>
+                    <ColumnConstraints percentWidth="25"/>
+                </columnConstraints>
+
+                <!-- Total Étudiants -->
+                <VBox spacing="5" style="-fx-border-color: #e0e0e0; -fx-border-radius: 5; -fx-padding: 15;"
+                      GridPane.rowIndex="0" GridPane.columnIndex="0">
+                    <Label text="Total Étudiants" style="-fx-text-fill: #666; -fx-font-size: 10;"/>
+                    <Label fx:id="totalStudentsLabel" text="0"
+                           style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+                </VBox>
+
+                <!-- Étudiants Payés -->
+                <VBox spacing="5" style="-fx-border-color: #4CAF50; -fx-border-radius: 5; -fx-padding: 15;"
+                      GridPane.rowIndex="0" GridPane.columnIndex="1">
+                    <Label text="Étudiants Payés" style="-fx-text-fill: #4CAF50; -fx-font-size: 10; -fx-font-weight: bold;"/>
+                    <Label fx:id="paidStudentsLabel" text="0"
+                           style="-fx-font-size: 18; -fx-font-weight: bold; -fx-text-fill: #4CAF50;"/>
+                </VBox>
+
+                <!-- Étudiants En Attente -->
+                <VBox spacing="5" style="-fx-border-color: #FF9800; -fx-border-radius: 5; -fx-padding: 15;"
+                      GridPane.rowIndex="0" GridPane.columnIndex="2">
+                    <Label text="En Attente" style="-fx-text-fill: #FF9800; -fx-font-size: 10; -fx-font-weight: bold;"/>
+                    <Label fx:id="unpaidStudentsLabel" text="0"
+                           style="-fx-font-size: 18; -fx-font-weight: bold; -fx-text-fill: #FF9800;"/>
+                </VBox>
+
+                <!-- Taux de Paiement -->
+                <VBox spacing="5" style="-fx-border-color: #2196F3; -fx-border-radius: 5; -fx-padding: 15;"
+                      GridPane.rowIndex="0" GridPane.columnIndex="3">
+                    <Label text="Taux de Paiement" style="-fx-text-fill: #2196F3; -fx-font-size: 10; -fx-font-weight: bold;"/>
+                    <Label fx:id="paymentRateLabel" text="0%"
+                           style="-fx-font-size: 18; -fx-font-weight: bold; -fx-text-fill: #2196F3;"/>
+                </VBox>
+            </GridPane>
+
+            <!-- Barre de progression -->
+            <VBox spacing="5">
+                <Label text="Progression des Paiements" style="-fx-font-weight: bold;"/>
+                <ProgressBar fx:id="paymentProgressBar" prefHeight="30"/>
+            </VBox>
+
+            <!-- Montants -->
+            <GridPane hgap="20" vgap="15">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="50"/>
+                    <ColumnConstraints percentWidth="50"/>
+                </columnConstraints>
+
+                <!-- Montant Attendu -->
+                <VBox spacing="5" style="-fx-padding: 10;"
+                      GridPane.rowIndex="0" GridPane.columnIndex="0">
+                    <Label text="Montant Attendu" style="-fx-font-weight: bold;"/>
+                    <Label fx:id="totalExpectedLabel" text="0.00"
+                           style="-fx-font-size: 14;"/>
+                </VBox>
+
+                <!-- Montant Collecté -->
+                <VBox spacing="5" style="-fx-padding: 10;"
+                      GridPane.rowIndex="0" GridPane.columnIndex="1">
+                    <Label text="Montant Collecté" style="-fx-font-weight: bold;"/>
+                    <Label fx:id="totalCollectedLabel" text="0.00"
+                           style="-fx-font-size: 14; -fx-text-fill: #4CAF50;"/>
+                </VBox>
+
+                <!-- Montant En Attente -->
+                <VBox spacing="5" style="-fx-padding: 10;"
+                      GridPane.rowIndex="1" GridPane.columnIndex="0">
+                    <Label text="Montant En Attente" style="-fx-font-weight: bold;"/>
+                    <Label fx:id="totalOverdueLabel" text="0.00"
+                           style="-fx-font-size: 14; -fx-text-fill: #FF9800;"/>
+                </VBox>
+            </GridPane>
+
+            <!-- Graphique -->
+            <VBox spacing="5">
+                <Label text="Distribution des Paiements" style="-fx-font-weight: bold;"/>
+                <BarChart fx:id="paymentChart" prefHeight="300">
+                    <xAxis>
+                        <CategoryAxis side="BOTTOM"/>
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis side="LEFT"/>
+                    </yAxis>
+                </BarChart>
+            </VBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 15; -fx-alignment: CENTER_RIGHT;">
+            <Button fx:id="exportButton" text="Exporter" onAction="#handleExport"
+                   style="-fx-padding: 10 30; -fx-font-size: 12; -fx-background-color: #2196F3; -fx-text-fill: white;"/>
+            <Button fx:id="closeButton" text="Fermer" onAction="#handleClose"
+                   style="-fx-padding: 10 30; -fx-font-size: 12;"/>
+        </HBox>
+    </bottom>
+</BorderPane>

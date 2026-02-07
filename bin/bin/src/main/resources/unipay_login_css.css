@@ -1,0 +1,353 @@
+/* ════════════════════════════════════════════════════════════════════════════
+   UNIPAY GESTION - LOGIN PAGE STYLES
+   Design professionnel avec effet crystal/miroir & glassmorphism
+   ════════════════════════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   VARIABLES GLOBALES & THÈME
+   ───────────────────────────────────────────────────────────────────────────── */
+.root-pane {
+    -fx-background-color: #ffffff;
+    -fx-font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+}
+
+/* Avec image de fond */
+.root-pane.with-background {
+    -fx-background-image: url('file:///path/to/background.png');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   LEFT PANEL - BRANDING
+   ───────────────────────────────────────────────────────────────────────────── */
+.left-panel {
+    -fx-background-color: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+    -fx-padding: 60 40;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 15, 0.5, 0, 8);
+}
+
+.brand-container {
+    -fx-padding: 60 0 0 0;
+    -fx-spacing: 30;
+    -fx-alignment: center-left;
+}
+
+.logo-container {
+    -fx-min-width: 140px;
+    -fx-min-height: 140px;
+    -fx-max-width: 140px;
+    -fx-max-height: 140px;
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-background-radius: 35px;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-width: 2px;
+    -fx-border-radius: 35px;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.2), 25, 0.5, 0, 8);
+    -fx-alignment: center;
+}
+
+.logo-placeholder {
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0.5, 0, 2);
+}
+
+.brand-title {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0.5, 0, 2);
+}
+
+.brand-subtitle {
+    -fx-font-size: 15px;
+    -fx-fill: rgba(255, 255, 255, 0.85);
+    -fx-text-alignment: center;
+}
+
+.features-box {
+    -fx-padding: 30 0 0 0;
+    -fx-spacing: 20;
+}
+
+.feature-icon {
+    -fx-font-size: 24;
+    -fx-text-fill: rgba(255, 255, 255, 0.9);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 3, 0.5, 0, 1);
+}
+
+.feature-text {
+    -fx-font-size: 14px;
+    -fx-fill: rgba(255, 255, 255, 0.85);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   RIGHT PANEL - LOGIN FORM
+   ───────────────────────────────────────────────────────────────────────────── */
+.right-panel {
+    -fx-background-color: #ffffff;
+    -fx-padding: 50;
+}
+
+.login-container {
+    -fx-padding: 20;
+    -fx-spacing: 25;
+    -fx-alignment: center;
+}
+
+.login-title {
+    -fx-font-size: 28;
+    -fx-font-weight: bold;
+    -fx-fill: #1f2937;
+    -fx-padding: 0 0 10 0;
+}
+
+.login-subtitle {
+    -fx-font-size: 14;
+    -fx-fill: #6b7280;
+    -fx-padding: 0 0 30 0;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   FORM INPUTS - ENHANCED
+   ───────────────────────────────────────────────────────────────────────────── */
+.form-container {
+    -fx-padding: 20 0 0 0;
+    -fx-spacing: 15;
+}
+
+.field-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #374151;
+    -fx-padding: 0 0 5 0;
+}
+
+.input-container {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-color: #e5e7eb;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 8;
+    -fx-padding: 0 0 0 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 4, 0.5, 0, 2);
+    -fx-spacing: 0;
+    -fx-alignment: center-left;
+}
+
+.input-container:hover {
+    -fx-border-color: #d1d5db;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 6, 0.5, 0, 3);
+}
+
+.input-container:focused {
+    -fx-border-color: #2563eb;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.25), 10, 0.6, 0, 4);
+}
+
+.input-icon {
+    -fx-padding: 0 0 0 12;
+    -fx-font-size: 18;
+    -fx-text-fill: #9ca3af;
+}
+
+.input-container:focused .input-icon {
+    -fx-text-fill: #2563eb;
+}
+
+.modern-input {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 13 14 13 8;
+    -fx-font-size: 14;
+    -fx-text-fill: #1f2937;
+    -fx-prompt-text-fill: #d1d5db;
+    -fx-font-family: 'Segoe UI', sans-serif;
+}
+
+.modern-input:focused {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-effect: none;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CHECKBOX & LINKS
+   ───────────────────────────────────────────────────────────────────────────── */
+.remember-checkbox {
+    -fx-font-size: 13;
+    -fx-text-fill: #6b7280;
+    -fx-padding: 10 0 0 0;
+}
+
+.remember-checkbox .box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d1d5db;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 4;
+}
+
+.remember-checkbox:selected .box {
+    -fx-background-color: #2563eb;
+    -fx-border-color: #2563eb;
+}
+
+.remember-checkbox:selected .mark {
+    -fx-background-color: white;
+}
+
+.forgot-link {
+    -fx-font-size: 13;
+    -fx-text-fill: #2563eb;
+    -fx-border-width: 0;
+    -fx-underline: false;
+    -fx-cursor: hand;
+}
+
+.forgot-link:hover {
+    -fx-text-fill: #1e40af;
+    -fx-underline: true;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   BUTTONS - MODERN DESIGN
+   ───────────────────────────────────────────────────────────────────────────── */
+.login-btn {
+    -fx-background-color: linear-gradient(to right, #2563eb, #1e40af);
+    -fx-text-fill: white;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+    -fx-padding: 14 0 14 0;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.3), 8, 0.6, 0, 4);
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-border-radius: 8;
+}
+
+.login-btn:hover {
+    -fx-background-color: linear-gradient(to right, #1e40af, #1e3a8a);
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.4), 12, 0.7, 0, 6);
+    -fx-scale-x: 1.01;
+    -fx-scale-y: 1.01;
+}
+
+.login-btn:pressed {
+    -fx-opacity: 0.95;
+    -fx-padding: 15 0 13 0;
+}
+
+.login-btn:disabled {
+    -fx-background-color: #d1d5db;
+    -fx-opacity: 0.6;
+    -fx-cursor: default;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DIVIDER
+   ───────────────────────────────────────────────────────────────────────────── */
+.divider-container {
+    -fx-padding: 15 0 15 0;
+    -fx-spacing: 12;
+    -fx-alignment: center;
+}
+
+.divider-line {
+    -fx-background-color: #e5e7eb;
+    -fx-border-width: 0 0 1 0;
+    -fx-max-width: infinity;
+}
+
+.divider-text {
+    -fx-font-size: 12;
+    -fx-fill: #9ca3af;
+    -fx-font-weight: bold;
+    -fx-padding: 0 10 0 10;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   REGISTER SECTION
+   ───────────────────────────────────────────────────────────────────────────── */
+.register-text {
+    -fx-font-size: 14;
+    -fx-fill: #6b7280;
+}
+
+.register-link {
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2563eb;
+    -fx-border-width: 0;
+    -fx-underline: false;
+    -fx-cursor: hand;
+}
+
+.register-link:hover {
+    -fx-text-fill: #1e40af;
+    -fx-underline: true;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   MESSAGE STYLES
+   ───────────────────────────────────────────────────────────────────────────── */
+.error-label {
+    -fx-text-fill: #ef4444;
+    -fx-font-size: 12;
+    -fx-padding: 12 16;
+    -fx-background-color: rgba(239, 68, 68, 0.08);
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(239, 68, 68, 0.3);
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-font-weight: bold;
+}
+
+.success-label {
+    -fx-text-fill: #10b981;
+    -fx-font-size: 12;
+    -fx-padding: 12 16;
+    -fx-background-color: rgba(16, 185, 129, 0.08);
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(16, 185, 129, 0.3);
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-font-weight: bold;
+}
+
+.warning-label {
+    -fx-text-fill: #f59e0b;
+    -fx-font-size: 12;
+    -fx-padding: 12 16;
+    -fx-background-color: rgba(245, 158, 11, 0.08);
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(245, 158, 11, 0.3);
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-font-weight: bold;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CLOSE BUTTON
+   ======================================== */
+.close-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #a0aec0;
+    -fx-font-size: 24px;
+    -fx-padding: 8 12;
+    -fx-cursor: hand;
+    -fx-background-radius: 8px;
+}
+
+.close-btn:hover {
+    -fx-background-color: #f7fafc;
+    -fx-text-fill: #718096;
+}
+
+.close-btn:pressed {
+    -fx-background-color: #edf2f7;
+}

@@ -1,0 +1,636 @@
+/* ════════════════════════════════════════════════════════════════════════════
+   UNIPAY GESTION - DIALOG STYLES
+   Styles pour new_payment.fxml & student_details.fxml
+   ════════════════════════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DIALOG PANE ROOT
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.dialog-pane {
+    -fx-background-color: #ffffff;
+    -fx-padding: 0;
+    -fx-font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: linear-gradient(to right, #2563eb, #1e40af);
+    -fx-padding: 24 0 0 0;
+    -fx-text-fill: white;
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .title {
+    -fx-text-fill: white;
+    -fx-padding: 24;
+}
+
+.dialog-pane .content {
+    -fx-padding: 30;
+    -fx-background-color: #ffffff;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DIALOG BUTTONS (OK/CANCEL)
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.dialog-pane .button-bar {
+    -fx-padding: 20 30 30 30;
+    -fx-spacing: 12;
+    -fx-alignment: center-right;
+    -fx-background-color: transparent;
+}
+
+.dialog-pane .button {
+    -fx-padding: 10 24 10 24;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.dialog-pane .button-bar .button:default {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.3), 8, 0.5, 0, 3);
+}
+
+.dialog-pane .button-bar .button:default:hover {
+    -fx-background-color: #1e40af;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.4), 12, 0.6, 0, 4);
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6b7280;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+}
+
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #cbd5e0;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   FORM SECTIONS
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.form-section {
+    -fx-spacing: 20;
+}
+
+.form-section-title {
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+    -fx-padding: 0 0 12 0;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 2 0;
+}
+
+.form-group {
+    -fx-spacing: 8;
+}
+
+.form-label {
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-text-fill: #374151;
+    -fx-padding: 0 0 4 0;
+}
+
+.form-required {
+    -fx-text-fill: #ef4444;
+    -fx-font-weight: bold;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   INPUT FIELDS - ENHANCED
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.form-input {
+    -fx-padding: 12 14 12 14;
+    -fx-font-size: 14;
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-text-fill: #1f2937;
+    -fx-prompt-text-fill: #d1d5db;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 4, 0.5, 0, 2);
+}
+
+.form-input:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #2563eb;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.25), 10, 0.6, 0, 4);
+}
+
+.form-input.error {
+    -fx-border-color: #ef4444;
+    -fx-border-width: 2;
+}
+
+.form-input.error:focused {
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.2), 10, 0.6, 0, 4);
+}
+
+.form-input.success {
+    -fx-border-color: #10b981;
+    -fx-border-width: 2;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DROPDOWN/COMBOBOX
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.combo-box {
+    -fx-padding: 12 14 12 14;
+    -fx-font-size: 14;
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-text-fill: #1f2937;
+}
+
+.combo-box:focused {
+    -fx-border-color: #2563eb;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.25), 10, 0.6, 0, 4);
+}
+
+.combo-box-popup {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 10, 0.5, 0, 4);
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1f2937;
+    -fx-padding: 10 14;
+    -fx-font-size: 13;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #f3f4f6;
+}
+
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: rgba(37, 99, 235, 0.15);
+    -fx-text-fill: #1e40af;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DATEPICKER
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.date-picker {
+    -fx-padding: 12 14 12 14;
+    -fx-font-size: 14;
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+}
+
+.date-picker:focused {
+    -fx-border-color: #2563eb;
+    -fx-border-width: 2;
+}
+
+.date-picker-popup {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 10, 0.5, 0, 4);
+}
+
+.date-cell {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1f2937;
+    -fx-padding: 8;
+}
+
+.date-cell:hover {
+    -fx-background-color: #f3f4f6;
+}
+
+.date-cell:selected {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   VALIDATION & ERROR MESSAGES
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.error-message {
+    -fx-text-fill: #ef4444;
+    -fx-font-size: 12;
+    -fx-padding: 4 0 0 0;
+    -fx-font-weight: bold;
+}
+
+.success-message {
+    -fx-text-fill: #10b981;
+    -fx-font-size: 12;
+    -fx-padding: 4 0 0 0;
+    -fx-font-weight: bold;
+}
+
+.warning-message {
+    -fx-text-fill: #f59e0b;
+    -fx-font-size: 12;
+    -fx-padding: 4 0 0 0;
+    -fx-font-weight: bold;
+}
+
+.info-message {
+    -fx-text-fill: #2563eb;
+    -fx-font-size: 12;
+    -fx-padding: 4 0 0 0;
+    -fx-font-weight: bold;
+}
+
+.validation-hint {
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 11;
+    -fx-padding: 4 0 0 0;
+    -fx-font-style: italic;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   ALERT BOX (Info/Warning/Error)
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.alert-container {
+    -fx-padding: 16;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-spacing: 12;
+}
+
+.alert-info {
+    -fx-background-color: rgba(59, 130, 246, 0.08);
+    -fx-border-color: rgba(59, 130, 246, 0.3);
+}
+
+.alert-warning {
+    -fx-background-color: rgba(245, 158, 11, 0.08);
+    -fx-border-color: rgba(245, 158, 11, 0.3);
+}
+
+.alert-error {
+    -fx-background-color: rgba(239, 68, 68, 0.08);
+    -fx-border-color: rgba(239, 68, 68, 0.3);
+}
+
+.alert-success {
+    -fx-background-color: rgba(16, 185, 129, 0.08);
+    -fx-border-color: rgba(16, 185, 129, 0.3);
+}
+
+.alert-title {
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.alert-info .alert-title {
+    -fx-text-fill: #1e40af;
+}
+
+.alert-warning .alert-title {
+    -fx-text-fill: #b45309;
+}
+
+.alert-error .alert-title {
+    -fx-text-fill: #991b1b;
+}
+
+.alert-success .alert-title {
+    -fx-text-fill: #065f46;
+}
+
+.alert-message {
+    -fx-text-fill: #4b5563;
+    -fx-font-size: 13;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   SECTION DIVIDERS
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.section-divider {
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 0;
+    -fx-margin-bottom: 20;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   INFO PANELS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.info-panel {
+    -fx-background-color: rgba(59, 130, 246, 0.08);
+    -fx-border-color: rgba(59, 130, 246, 0.2);
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 16;
+    -fx-spacing: 8;
+}
+
+.info-panel-title {
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e40af;
+}
+
+.info-panel-text {
+    -fx-font-size: 13;
+    -fx-text-fill: #4b5563;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DETAILED CARD (Student Info)
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.detail-card {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 16;
+    -fx-spacing: 12;
+}
+
+.detail-card-title {
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+    -fx-padding: 0 0 8 0;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.detail-row {
+    -fx-spacing: 12;
+    -fx-padding: 8 0;
+}
+
+.detail-label {
+    -fx-font-size: 12;
+    -fx-text-fill: #6b7280;
+    -fx-font-weight: bold;
+    -fx-min-width: 120;
+}
+
+.detail-value {
+    -fx-font-size: 13;
+    -fx-text-fill: #1f2937;
+    -fx-font-weight: 500;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   PROGRESS & STATUS INDICATORS
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.status-indicator {
+    -fx-background-radius: 50;
+    -fx-min-width: 20;
+    -fx-min-height: 20;
+    -fx-max-width: 20;
+    -fx-max-height: 20;
+}
+
+.status-paid {
+    -fx-background-color: #10b981;
+}
+
+.status-pending {
+    -fx-background-color: #f59e0b;
+}
+
+.status-unpaid {
+    -fx-background-color: #ef4444;
+}
+
+.progress-indicator {
+    -fx-padding: 8;
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 10;
+    -fx-border-width: 0;
+}
+
+.progress-indicator:indeterminate {
+    -fx-progress-color: #2563eb;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   PROGRESS BAR
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.progress-bar {
+    -fx-padding: 6;
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 10;
+}
+
+.progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #2563eb, #3b82f6);
+    -fx-background-radius: 10;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   BADGES & TAGS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.badge {
+    -fx-padding: 6 12 6 12;
+    -fx-background-radius: 20;
+    -fx-font-size: 11;
+    -fx-font-weight: bold;
+}
+
+.badge-blue {
+    -fx-background-color: rgba(37, 99, 235, 0.15);
+    -fx-text-fill: #1e40af;
+}
+
+.badge-green {
+    -fx-background-color: rgba(16, 185, 129, 0.15);
+    -fx-text-fill: #065f46;
+}
+
+.badge-orange {
+    -fx-background-color: rgba(245, 158, 11, 0.15);
+    -fx-text-fill: #b45309;
+}
+
+.badge-red {
+    -fx-background-color: rgba(239, 68, 68, 0.15);
+    -fx-text-fill: #991b1b;
+}
+
+.badge-gray {
+    -fx-background-color: rgba(107, 114, 128, 0.15);
+    -fx-text-fill: #374151;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   TABLES IN DIALOGS
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.dialog-table {
+    -fx-background-color: #ffffff;
+    -fx-border-width: 0;
+    -fx-table-cell-border-color: #e2e8f0;
+}
+
+.dialog-table .column-header {
+    -fx-background-color: #f3f4f6;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1.5 0;
+    -fx-text-fill: #4b5563;
+    -fx-font-weight: bold;
+    -fx-font-size: 12;
+    -fx-padding: 10;
+}
+
+.dialog-table .table-row-cell {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10;
+    -fx-text-fill: #1f2937;
+    -fx-font-size: 12;
+}
+
+.dialog-table .table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.dialog-table .table-row-cell:selected {
+    -fx-background-color: rgba(37, 99, 235, 0.1);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   SCROLLPANE
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #cbd5e0;
+    -fx-background-radius: 5;
+    -fx-opacity: 0.7;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #9ca3af;
+    -fx-opacity: 1;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   BUTTONS IN DIALOGS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.dialog-button-primary {
+    -fx-padding: 10 24 10 24;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.3), 8, 0.5, 0, 3);
+}
+
+.dialog-button-primary:hover {
+    -fx-background-color: #1e40af;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.4), 12, 0.6, 0, 4);
+}
+
+.dialog-button-secondary {
+    -fx-padding: 10 24 10 24;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-background-color: transparent;
+    -fx-text-fill: #6b7280;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.dialog-button-secondary:hover {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #cbd5e0;
+}
+
+.dialog-button-danger {
+    -fx-padding: 10 24 10 24;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-background-color: transparent;
+    -fx-text-fill: #ef4444;
+    -fx-border-color: #fca5a5;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.dialog-button-danger:hover {
+    -fx-background-color: #fef2f2;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   LABELS & TEXT
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.label {
+    -fx-text-fill: #1f2937;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 13;
+}
+
+.label-muted {
+    -fx-text-fill: #6b7280;
+}
+
+.label-small {
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 11;
+}
+
+.label-emphasis {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+/* ───────────────────────────────────────────────────────────────────────────── */
+.tooltip {
+    -fx-background-color: #1f2937;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-font-size: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0.5, 0, 4);
+}

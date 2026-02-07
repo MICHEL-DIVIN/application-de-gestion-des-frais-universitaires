@@ -1,0 +1,608 @@
+/* ════════════════════════════════════════════════════════════════════════════
+   UNIPAY GESTION - PAGES ADDITIONNELLES
+   Styles pour register.fxml, classe.fxml, rapport.fxml
+   ════════════════════════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   STYLES PARTAGÉES
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.page-container {
+    -fx-background-color: #f8fafc;
+    -fx-padding: 0;
+}
+
+.page-header {
+    -fx-background-color: linear-gradient(to right, #2563eb, #1e40af);
+    -fx-padding: 30 40 40 40;
+    -fx-spacing: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0.5, 0, 5);
+}
+
+.page-header-title {
+    -fx-font-size: 28;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.page-header-subtitle {
+    -fx-font-size: 14;
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+}
+
+.page-content {
+    -fx-padding: 40;
+    -fx-spacing: 30;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   BREADCRUMB
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.breadcrumb-container {
+    -fx-spacing: 8;
+    -fx-alignment: center-left;
+    -fx-padding: 12 0;
+}
+
+.breadcrumb-item {
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 12;
+}
+
+.breadcrumb-separator {
+    -fx-text-fill: #d1d5db;
+    -fx-font-size: 14;
+}
+
+.breadcrumb-active {
+    -fx-text-fill: #2563eb;
+    -fx-font-weight: bold;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   FORM MULTIPAGE (REGISTER)
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.form-card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 30;
+    -fx-spacing: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0.5, 0, 4);
+}
+
+.form-card-title {
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+    -fx-padding: 0 0 15 0;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 2 0;
+}
+
+.form-row {
+    -fx-spacing: 20;
+}
+
+.form-field {
+    -fx-spacing: 8;
+    -fx-min-width: 0;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   STEPS INDICATOR (Registration Steps)
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.steps-indicator {
+    -fx-spacing: 12;
+    -fx-alignment: center;
+    -fx-padding: 20 0;
+}
+
+.step-item {
+    -fx-spacing: 12;
+    -fx-alignment: center;
+}
+
+.step-number {
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 50;
+    -fx-pref-width: 40;
+    -fx-pref-height: 40;
+    -fx-alignment: center;
+    -fx-text-fill: #6b7280;
+    -fx-font-weight: bold;
+    -fx-font-size: 14;
+}
+
+.step-number.active {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.step-number.completed {
+    -fx-background-color: #10b981;
+    -fx-text-fill: white;
+}
+
+.step-line {
+    -fx-min-width: 40;
+    -fx-background-color: #e2e8f0;
+    -fx-pref-height: 2;
+}
+
+.step-line.active {
+    -fx-background-color: #2563eb;
+}
+
+.step-line.completed {
+    -fx-background-color: #10b981;
+}
+
+.step-label {
+    -fx-font-size: 12;
+    -fx-text-fill: #6b7280;
+}
+
+.step-label.active {
+    -fx-text-fill: #2563eb;
+    -fx-font-weight: bold;
+}
+
+.step-label.completed {
+    -fx-text-fill: #10b981;
+    -fx-font-weight: bold;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   FORM VALIDATION FEEDBACK
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.field-with-validation {
+    -fx-spacing: 6;
+}
+
+.validation-icon {
+    -fx-font-size: 16;
+    -fx-padding: 0 0 0 8;
+}
+
+.validation-icon.success {
+    -fx-text-fill: #10b981;
+}
+
+.validation-icon.error {
+    -fx-text-fill: #ef4444;
+}
+
+.validation-icon.warning {
+    -fx-text-fill: #f59e0b;
+}
+
+.validation-feedback {
+    -fx-font-size: 12;
+    -fx-padding: 4 0 0 0;
+}
+
+.validation-feedback.success {
+    -fx-text-fill: #10b981;
+}
+
+.validation-feedback.error {
+    -fx-text-fill: #ef4444;
+}
+
+.validation-feedback.warning {
+    -fx-text-fill: #f59e0b;
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   CLASSE MANAGEMENT
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.class-grid {
+    -fx-hgap: 20;
+    -fx-vgap: 20;
+    -fx-background-color: transparent;
+}
+
+.class-card-item {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 24;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0.5, 0, 4);
+}
+
+.class-card-item:hover {
+    -fx-border-color: #cbd5e0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 12, 0.6, 0, 6);
+    -fx-cursor: hand;
+}
+
+.class-header {
+    -fx-spacing: 12;
+    -fx-alignment: center-left;
+}
+
+.class-icon {
+    -fx-font-size: 28;
+    -fx-text-fill: #2563eb;
+    -fx-min-width: 48;
+    -fx-min-height: 48;
+    -fx-background-color: rgba(37, 99, 235, 0.1);
+    -fx-background-radius: 8;
+    -fx-alignment: center;
+}
+
+.class-info {
+    -fx-spacing: 4;
+}
+
+.class-code {
+    -fx-font-size: 12;
+    -fx-text-fill: #6b7280;
+    -fx-font-family: 'Courier New', monospace;
+    -fx-font-weight: bold;
+}
+
+.class-name {
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+.class-level {
+    -fx-font-size: 12;
+    -fx-text-fill: #6b7280;
+}
+
+.class-stats {
+    -fx-spacing: 12;
+    -fx-padding: 12 0;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1 0 1 0;
+}
+
+.stat-item {
+    -fx-spacing: 4;
+    -fx-alignment: center;
+}
+
+.stat-label {
+    -fx-font-size: 11;
+    -fx-text-fill: #6b7280;
+}
+
+.stat-number {
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+.class-actions {
+    -fx-spacing: 8;
+    -fx-alignment: center-left;
+}
+
+.class-action-btn {
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.class-action-btn:hover {
+    -fx-background-color: #1e40af;
+}
+
+.class-action-btn-secondary {
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+    -fx-background-color: transparent;
+    -fx-text-fill: #2563eb;
+    -fx-border-color: #2563eb;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.class-action-btn-secondary:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.08);
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   RAPPORT/RAPPORT (Reports)
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+.report-container {
+    -fx-spacing: 30;
+    -fx-background-color: transparent;
+}
+
+.report-card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 24;
+    -fx-spacing: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0.5, 0, 4);
+}
+
+.report-title {
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+    -fx-padding: 0 0 12 0;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 2 0;
+}
+
+.report-section {
+    -fx-spacing: 12;
+}
+
+.report-section-title {
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2563eb;
+}
+
+.report-grid {
+    -fx-hgap: 20;
+    -fx-vgap: 20;
+}
+
+.report-metric {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 16;
+    -fx-spacing: 8;
+}
+
+.metric-label {
+    -fx-font-size: 12;
+    -fx-text-fill: #6b7280;
+    -fx-font-weight: bold;
+}
+
+.metric-value {
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+    -fx-font-family: 'Courier New', monospace;
+}
+
+.metric-unit {
+    -fx-font-size: 11;
+    -fx-text-fill: #9ca3af;
+}
+
+.metric-change {
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+}
+
+.metric-change.positive {
+    -fx-text-fill: #10b981;
+}
+
+.metric-change.negative {
+    -fx-text-fill: #ef4444;
+}
+
+.metric-change.neutral {
+    -fx-text-fill: #6b7280;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CHART CONTAINER
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.chart-container {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 24;
+    -fx-spacing: 16;
+    -fx-min-height: 400;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0.5, 0, 4);
+}
+
+.chart-title {
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+.chart-placeholder {
+    -fx-alignment: center;
+    -fx-text-fill: #9ca3af;
+    -fx-font-size: 14;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   EXPORT OPTIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.export-options {
+    -fx-spacing: 12;
+    -fx-alignment: center-left;
+}
+
+.export-btn {
+    -fx-padding: 10 18 10 18;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-background-color: transparent;
+    -fx-text-fill: #2563eb;
+    -fx-border-color: #2563eb;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-cursor: hand;
+}
+
+.export-btn:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.08);
+}
+
+.export-btn.primary {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.export-btn.primary:hover {
+    -fx-background-color: #1e40af;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   FILTER TOOLBAR
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.filter-toolbar {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 16;
+    -fx-spacing: 16;
+    -fx-alignment: center-left;
+}
+
+.filter-group {
+    -fx-spacing: 8;
+    -fx-alignment: center;
+}
+
+.filter-label {
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4b5563;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   EMPTY STATE & LOADING
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.empty-state {
+    -fx-alignment: center;
+    -fx-spacing: 20;
+    -fx-padding: 60;
+}
+
+.empty-icon {
+    -fx-font-size: 64;
+    -fx-text-fill: #d1d5db;
+    -fx-opacity: 0.4;
+}
+
+.empty-title {
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4b5563;
+}
+
+.empty-message {
+    -fx-font-size: 13;
+    -fx-text-fill: #6b7280;
+    -fx-text-alignment: center;
+}
+
+.empty-action {
+    -fx-padding: 12 24 12 24;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   TABS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.tab-pane {
+    -fx-padding: 0;
+    -fx-border-color: -fx-border-color;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+}
+
+.tab-header-background {
+    -fx-background-color: #f8fafc;
+}
+
+.tab {
+    -fx-background-color: transparent;
+    -fx-padding: 12 24 12 24;
+    -fx-text-fill: #6b7280;
+    -fx-font-weight: bold;
+    -fx-border-color: transparent;
+}
+
+.tab:selected {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #2563eb;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 3 0;
+    -fx-border-bottom-color: #2563eb;
+}
+
+.tab .tab-label {
+    -fx-font-size: 13;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   TEXTAREA
+   ───────────────────────────────────────────────────────────────────────────── */
+
+.text-area {
+    -fx-padding: 12;
+    -fx-font-size: 13;
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-control-inner-background: #ffffff;
+    -fx-text-fill: #1f2937;
+}
+
+.text-area:focused {
+    -fx-border-color: #2563eb;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.2), 8, 0.5, 0, 3);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   RESPONSIVE
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@media (max-width: 1024) {
+    .form-row {
+        -fx-spacing: 0;
+    }
+    
+    .class-grid {
+        -fx-hgap: 12;
+        -fx-vgap: 12;
+    }
+    
+    .report-grid {
+        -fx-hgap: 12;
+        -fx-vgap: 12;
+    }
+}

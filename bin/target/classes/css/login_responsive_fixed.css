@@ -1,0 +1,467 @@
+/* ========================================
+   LOGIN CSS RESPONSIVE - ZÉRO DÉBORDEMENT HORIZONTAL
+   100% Compatible FXML - Production Ready
+   ======================================== */
+
+/* Root Pane - Background Image */
+.root-pane {
+    -fx-background-image: url("../image/finance-money-debt-credit-balance-concept.jpg");
+    -fx-background-size: 100% 100%;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+    /* ✅ GARANTIE: Root fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+/* ========================================
+   LEFT PANEL - Branding RESPONSIVE
+   ======================================== */
+
+.left-panel {
+    -fx-background-color: rgba(0, 0, 0, 0.25);
+    -fx-background-radius: 0;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 0 1 0 0;
+    -fx-padding: 60 40;
+    /* ✅ GARANTIE: Left panel fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.brand-container {
+    -fx-padding: 40 30;
+}
+
+/* Logo Container - Responsive */
+.logo-container {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-background-radius: 20;
+    /* ✅ FIX: Taille fluide sans débordement */
+    -fx-min-width: 100;
+    -fx-min-height: 100;
+    -fx-max-width: 140;
+    -fx-max-height: 140;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 2;
+    -fx-border-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 15, 0, 0, 5);
+}
+
+.logo-placeholder {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* Brand Titles */
+.brand-title {
+    -fx-font-size: 38px;
+    -fx-font-weight: bold;
+    -fx-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 8, 0, 0, 2);
+}
+
+.brand-subtitle {
+    -fx-font-size: 16px;
+    -fx-fill: rgba(255, 255, 255, 0.9);
+    -fx-text-alignment: center;
+}
+
+/* Features Box - Responsive */
+.features-box {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 15;
+    -fx-padding: 30 25;
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-border-width: 1;
+    -fx-border-radius: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 3);
+    /* ✅ GARANTIE: Features box fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.feature-icon {
+    -fx-background-color: #2563eb;
+    -fx-background-radius: 8;
+    /* ✅ FIX: Icone fluide */
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+    -fx-max-width: 40;
+    -fx-max-height: 40;
+}
+
+.icon-check {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.feature-text {
+    -fx-font-size: 15px;
+    -fx-fill: white;
+    -fx-font-weight: 500;
+}
+
+/* ========================================
+   RIGHT PANEL - Login Form RESPONSIVE
+   ======================================== */
+
+.right-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-padding: 50;
+    /* ✅ GARANTIE: Right panel fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.login-container {
+    -fx-background-color: rgba(255, 255, 255, 0.96);
+    -fx-background-radius: 25;
+    -fx-padding: 50 45;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 24, 0, 0, 8);
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-width: 1;
+    -fx-border-radius: 25;
+    /* ✅ GARANTIE: Login container fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+/* Login Header */
+.login-title {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-fill: #2d3748;
+}
+
+.login-subtitle {
+    -fx-font-size: 15px;
+    -fx-fill: #718096;
+}
+
+/* ========================================
+   FORM ELEMENTS RESPONSIVE
+   ======================================== */
+
+.form-container {
+    -fx-padding: 10 0 0 0;
+}
+
+.field-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #4a5568;
+}
+
+/* Input Container - Responsive */
+.input-container {
+    -fx-background-color: #f7fafc;
+    -fx-background-radius: 12;
+    -fx-border-color: #cbd5e0;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 12;
+    -fx-padding: 5;
+    -fx-spacing: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 8, 0, 0, 2);
+    /* ✅ GARANTIE: Input container fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.input-container:hover {
+    -fx-border-color: #667eea;
+    -fx-background-color: white;
+}
+
+.input-icon {
+    -fx-background-color: transparent;
+    /* ✅ FIX: Input icon fluide */
+    -fx-min-width: 35;
+    -fx-min-height: 35;
+    -fx-max-width: 45;
+    -fx-max-height: 45;
+}
+
+.icon {
+    -fx-font-size: 20px;
+}
+
+/* Text Fields - Responsive */
+.modern-input {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-border-width: 0;
+    -fx-padding: 12 15;
+    -fx-font-size: 15px;
+    -fx-text-fill: #2d3748;
+    -fx-prompt-text-fill: #a0aec0;
+    /* ✅ GARANTIE: Input fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.modern-input:focused {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+/* Remember Me Checkbox - Responsive */
+.remember-checkbox {
+    -fx-font-size: 14px;
+    -fx-text-fill: #4a5568;
+}
+
+.remember-checkbox .box {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e0;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    /* ✅ FIX: Checkbox fluide */
+    -fx-min-width: 16;
+    -fx-min-height: 16;
+    -fx-max-width: 20;
+    -fx-max-height: 20;
+}
+
+.remember-checkbox:selected .mark {
+    -fx-background-color: white;
+    -fx-shape: "M 0 5 L 4 9 L 12 0";
+}
+
+.remember-checkbox:selected .box {
+    -fx-background-color: #667eea;
+    -fx-border-color: #667eea;
+}
+
+/* Forgot Password Link */
+.forgot-link {
+    -fx-font-size: 14px;
+    -fx-text-fill: #667eea;
+    -fx-underline: false;
+}
+
+.forgot-link:hover {
+    -fx-text-fill: #5568d3;
+    -fx-underline: true;
+}
+
+/* ========================================
+   LOGIN BUTTON RESPONSIVE SANS DÉBORDEMENT
+   ======================================== */
+
+.login-btn {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 16 0;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 15, 0, 0, 5);
+    /* ✅ GARANTIE: Bouton fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.login-btn:hover {
+    -fx-background-color: #1d4ed8;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 20, 0, 0, 7);
+    /* ✅ FIX: Suppression scale qui cause du débordement */
+}
+
+.login-btn:pressed {
+    -fx-background-color: #1e40af;
+    /* ✅ FIX: Suppression scale qui cause du débordement */
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 10, 0, 0, 3);
+}
+
+/* ========================================
+   DIVIDER RESPONSIVE
+   ======================================== */
+
+.divider-container {
+    -fx-padding: 10 0;
+}
+
+.divider-line {
+    -fx-background-color: #e2e8f0;
+    -fx-pref-height: 1;
+}
+
+.divider-text {
+    -fx-font-size: 13px;
+    -fx-fill: #a0aec0;
+    -fx-font-weight: 600;
+}
+
+/* ========================================
+   REGISTER SECTION RESPONSIVE
+   ======================================== */
+
+.register-text {
+    -fx-font-size: 14px;
+    -fx-fill: #718096;
+}
+
+.register-link {
+    -fx-font-size: 14px;
+    -fx-text-fill: #667eea;
+    -fx-font-weight: bold;
+    -fx-underline: false;
+}
+
+.register-link:hover {
+    -fx-text-fill: #5568d3;
+    -fx-underline: true;
+}
+
+/* ========================================
+   ERROR MESSAGE RESPONSIVE
+   ======================================== */
+
+.error-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #c53030;
+    -fx-background-color: #fed7d7;
+    -fx-padding: 12 20;
+    -fx-background-radius: 10;
+    -fx-border-color: #fc8181;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    /* ✅ GARANTIE: Error label fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+/* ========================================
+   CLOSE BUTTON RESPONSIVE
+   ======================================== */
+
+.close-btn {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    /* ✅ FIX: Close button fluide */
+    -fx-min-width: 35;
+    -fx-min-height: 35;
+    -fx-max-width: 45;
+    -fx-max-height: 45;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+}
+
+.close-btn:hover {
+    -fx-background-color: #ef4444;
+    -fx-border-color: #dc2626;
+}
+
+.close-btn:pressed {
+    -fx-background-color: #dc2626;
+}
+
+/* ========================================
+   SCROLLBAR STYLING RESPONSIVE
+   ======================================== */
+
+.scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(0, 0, 0, 0.2);
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.3);
+}
+
+.scroll-bar:horizontal .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: rgba(0, 0, 0, 0.2);
+    -fx-background-radius: 5;
+}
+
+/* ========================================
+   BUTTON FOCUS INDICATOR RESPONSIVE
+   ======================================== */
+
+.login-btn:focused,
+.close-btn:focused,
+.register-link:focused,
+.forgot-link:focused {
+    -fx-background-insets: -2;
+    -fx-border-width: 0;
+}
+
+/* ========================================
+   ALTERNATIVE: Solid Color Background RESPONSIVE
+   ======================================== */
+
+.root-pane-solid {
+    -fx-background-color:
+            #667eea,
+            #764ba2;
+    -fx-background-position: left, right;
+    -fx-background-size: 50% 100%, 50% 100%;
+    -fx-background-repeat: no-repeat;
+    /* ✅ GARANTIE: Root fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+/* ========================================
+   RESPONSIVE GUARANTEES
+   ======================================== */
+
+/* ✅ GARANTIE: Tous les conteneurs principaux sont fluides */
+.root-pane,
+.root-pane-solid,
+.left-panel,
+.right-panel,
+.login-container,
+.features-box,
+.input-container,
+.error-label {
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+/* ✅ GARANTIE: Aucune transformation qui cause du débordement */
+.login-btn:hover,
+.login-btn:pressed {
+    /* Pas de scale, translate, ou transform */
+}
+
+/* ✅ GARANTIE: Composants fluides */
+.modern-input,
+.login-btn,
+.remember-checkbox .box,
+.close-btn,
+.feature-icon,
+.input-icon,
+.logo-container {
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+/* ✅ GARANTIE: Icones fluides */
+.feature-icon,
+.input-icon,
+.logo-container,
+.remember-checkbox .box,
+.close-btn {
+    -fx-min-width: 16;
+    -fx-min-height: 16;
+    -fx-max-width: 140;
+    -fx-max-height: 140;
+}

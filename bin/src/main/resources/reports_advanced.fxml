@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane fx:id="advancedTabPane" tabClosingPolicy="UNAVAILABLE"
+         xmlns="http://javafx.com/javafx"
+         xmlns:fx="http://javafx.com/fxml"
+         fx:controller="com.unipay.controller.AdvancedReportController">
+
+    <!-- Tab: Graphique Tendances -->
+    <Tab text="Tendances" closable="false">
+        <VBox spacing="10" style="-fx-padding: 15;">
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Mois:" />
+                <Spinner fx:id="trendMonthsSpinner" min="1" max="12" initialValue="6" prefWidth="80" />
+                <Button text="Générer Graphique" onAction="#generateTrendChart" style="-fx-padding: 5 15;" />
+            </HBox>
+
+            <LineChart fx:id="trendLineChart" VBox.vgrow="ALWAYS">
+                <xAxis>
+                    <CategoryAxis fx:id="trendXAxis" label="Mois" />
+                </xAxis>
+                <yAxis>
+                    <NumberAxis fx:id="trendYAxis" label="Montant (DA)" />
+                </yAxis>
+            </LineChart>
+        </VBox>
+    </Tab>
+
+    <!-- Tab: Taux Tendances -->
+    <Tab text="Taux de Paiement Tendance" closable="false">
+        <VBox spacing="10" style="-fx-padding: 15;">
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Mois:" />
+                <Spinner fx:id="rateMonthsSpinner" min="1" max="12" initialValue="6" prefWidth="80" />
+                <Button text="Générer Graphique" onAction="#generateRateTrendChart" style="-fx-padding: 5 15;" />
+            </HBox>
+
+            <AreaChart fx:id="rateTrendChart" VBox.vgrow="ALWAYS">
+                <xAxis>
+                    <CategoryAxis fx:id="rateXAxis" label="Mois" />
+                </xAxis>
+                <yAxis>
+                    <NumberAxis fx:id="rateYAxis" label="Taux (%)" />
+                </yAxis>
+            </AreaChart>
+        </VBox>
+    </Tab>
+
+    <!-- Tab: Comparaison Périodes -->
+    <Tab text="Comparaison Périodes" closable="false">
+        <VBox spacing="10" style="-fx-padding: 15;">
+            <VBox spacing="8" style="-fx-border-color: #E0E0E0; -fx-border-width: 1; -fx-padding: 10; -fx-background-color: #FAFAFA;">
+                <Label text="Période 1" style="-fx-font-weight: bold;" />
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label text="Du:" />
+                    <DatePicker fx:id="period1StartDate" prefWidth="150" />
+                    <Label text="Au:" />
+                    <DatePicker fx:id="period1EndDate" prefWidth="150" />
+                </HBox>
+            </VBox>
+
+            <VBox spacing="8" style="-fx-border-color: #E0E0E0; -fx-border-width: 1; -fx-padding: 10; -fx-background-color: #FAFAFA;">
+                <Label text="Période 2" style="-fx-font-weight: bold;" />
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Label text="Du:" />
+                    <DatePicker fx:id="period2StartDate" prefWidth="150" />
+                    <Label text="Au:" />
+                    <DatePicker fx:id="period2EndDate" prefWidth="150" />
+                </HBox>
+            </VBox>
+
+            <Button text="Comparer Périodes" onAction="#generateComparisonChart"
+                    style="-fx-padding: 8 15; -fx-font-size: 11;" />
+
+            <BarChart fx:id="comparisonChart" VBox.vgrow="ALWAYS">
+                <xAxis>
+                    <CategoryAxis fx:id="comparisonXAxis" label="Métrique" />
+                </xAxis>
+                <yAxis>
+                    <NumberAxis fx:id="comparisonYAxis" label="Valeur" />
+                </yAxis>
+            </BarChart>
+
+            <!-- Tableau de résultats -->
+            <TableView fx:id="comparisonTable" prefHeight="150">
+                <columns>
+                    <TableColumn prefWidth="150">
+                        <text>Métrique</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="150">
+                        <text>Période 1</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="150">
+                        <text>Période 2</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="120">
+                        <text>Évolution %</text>
+                    </TableColumn>
+                </columns>
+            </TableView>
+        </VBox>
+    </Tab>
+
+    <!-- Tab: Prévisions -->
+    <Tab text="Prévisions" closable="false">
+        <VBox spacing="10" style="-fx-padding: 15;">
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Historique (mois):" />
+                <Spinner fx:id="historicalMonthsSpinner" min="3" max="24" initialValue="6" prefWidth="80" />
+                <Label text="Prévision (mois):" />
+                <Spinner fx:id="forecastMonthsSpinner" min="1" max="12" initialValue="3" prefWidth="80" />
+                <Button text="Générer Prévisions" onAction="#generateForecast" style="-fx-padding: 5 15;" />
+            </HBox>
+
+            <LineChart fx:id="forecastChart" VBox.vgrow="ALWAYS">
+                <xAxis>
+                    <CategoryAxis fx:id="forecastXAxis" label="Mois" />
+                </xAxis>
+                <yAxis>
+                    <NumberAxis fx:id="forecastYAxis" label="Montant (DA)" />
+                </yAxis>
+            </LineChart>
+
+            <TableView fx:id="forecastTable" prefHeight="150">
+                <columns>
+                    <TableColumn prefWidth="150">
+                        <text>Mois</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="150">
+                        <text>Prévision (DA)</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="100">
+                        <text>Type</text>
+                    </TableColumn>
+                </columns>
+            </TableView>
+        </VBox>
+    </Tab>
+
+    <!-- Tab: Analyse Retards -->
+    <Tab text="Analyse Retards" closable="false">
+        <VBox spacing="10" style="-fx-padding: 15;">
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Button text="Actualiser Analyse" onAction="#generateOverdueAnalysis" style="-fx-padding: 5 15;" />
+            </HBox>
+
+            <PieChart fx:id="overdueChart" VBox.vgrow="ALWAYS" />
+
+            <TableView fx:id="overdueAnalysisTable" prefHeight="150">
+                <columns>
+                    <TableColumn prefWidth="150">
+                        <text>Catégorie</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="100">
+                        <text>Nombre</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="100">
+                        <text>Pourcentage</text>
+                    </TableColumn>
+                </columns>
+            </TableView>
+        </VBox>
+    </Tab>
+
+    <!-- Tab: Planification Rapports -->
+    <Tab text="Planification" closable="false">
+        <VBox spacing="10" style="-fx-padding: 15;">
+            <VBox spacing="8" style="-fx-border-color: #E0E0E0; -fx-border-width: 1; -fx-padding: 10; -fx-background-color: #FAFAFA;">
+                <Label text="Ajouter une Nouvelle Planification" style="-fx-font-weight: bold;" />
+                <GridPane hgap="10" vgap="10">
+                    <columnConstraints>
+                        <ColumnConstraints prefWidth="120" />
+                        <ColumnConstraints prefWidth="200" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints minHeight="30" />
+                        <RowConstraints minHeight="30" />
+                        <RowConstraints minHeight="30" />
+                        <RowConstraints minHeight="30" />
+                    </rowConstraints>
+
+                    <Label text="Rapport:" />
+                    <ComboBox fx:id="scheduleReportCombo" GridPane.columnIndex="1" prefWidth="200" />
+
+                    <Label text="Fréquence:" GridPane.rowIndex="1" />
+                    <ComboBox fx:id="scheduleFrequencyCombo" GridPane.rowIndex="1" GridPane.columnIndex="1" prefWidth="200" />
+
+                    <Label text="Heure:" GridPane.rowIndex="2" />
+                    <HBox spacing="5" GridPane.rowIndex="2" GridPane.columnIndex="1">
+                        <Spinner fx:id="scheduleHourSpinner" min="0" max="23" initialValue="14" prefWidth="70" />
+                        <Label text=":" />
+                        <Spinner fx:id="scheduleMinSpinner" min="0" max="59" initialValue="0" prefWidth="70" />
+                    </HBox>
+
+                    <Label text="Destinataires:" GridPane.rowIndex="3" />
+                    <TextField fx:id="scheduleRecipientsField" GridPane.rowIndex="3" GridPane.columnIndex="1"
+                               promptText="email1@example.com, email2@example.com" />
+                </GridPane>
+
+                <Button text="Planifier Rapport" onAction="#scheduleNewReport" style="-fx-padding: 8 15;" />
+            </VBox>
+
+            <!-- Liste des rapports planifiés -->
+            <Label text="Rapports Planifiés" style="-fx-font-weight: bold;" />
+            <TableView fx:id="scheduledReportsTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn prefWidth="150">
+                        <text>Rapport</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="120">
+                        <text>Fréquence</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="80">
+                        <text>Heure</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="200">
+                        <text>Destinataires</text>
+                    </TableColumn>
+                    <TableColumn prefWidth="100">
+                        <text>Actions</text>
+                    </TableColumn>
+                </columns>
+            </TableView>
+        </VBox>
+    </Tab>
+
+</TabPane>

@@ -1,0 +1,77 @@
+/* Style général */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* Label d’erreur */
+#errorLabel {
+    -fx-text-fill: red;
+    -fx-font-size: 12px;}
+
+/* Champs de formulaire arrondis */
+.rounded-field {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #d1c4e9;
+    -fx-border-width: 1;
+    -fx-padding: 8 10;
+    -fx-pref-width: 100%;
+    -fx-background-color: white;
+}
+
+/* ComboBox personnalisée */
+.rounded-combo {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #d1c4e9;
+    -fx-border-width: 1;
+    -fx-padding: 5 8;
+    -fx-pref-width: 100%;
+    -fx-background-color: white;
+}
+
+.combo-box .arrow-button {
+    -fx-background-radius: 12;
+}
+
+.combo-box-base {
+    -fx-background-radius: 12;
+}
+
+/* CheckBox */
+.check-box {
+    -fx-text-fill: #333;
+}
+
+/* Boutons */
+.button {
+    -fx-cursor: hand;
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 8 16;
+}
+
+/* Bouton violet (inscription) */
+.button:focused {
+    -fx-background-color: #512da8;
+    -fx-text-fill: white;
+}
+
+/* Bouton retour */
+.button:cancel {
+    -fx-background-color: #cccccc;
+    -fx-text-fill: black;
+}
+
+/* Effet sur hover */
+.button:hover {
+    -fx-opacity: 0.9;
+}
+
+/* Optionnel : style spécifique à la carte floutée */
+#formContainer {
+    -fx-background-color: rgba(255,255,255,0.5);
+    -fx-background-radius: 20;
+    -fx-padding: 30 40;
+}

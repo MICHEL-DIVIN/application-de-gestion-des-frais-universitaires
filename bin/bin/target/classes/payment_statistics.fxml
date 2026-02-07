@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="600.0" prefWidth="700.0" maxWidth="Infinity" spacing="15.0" style="-fx-padding: 15;" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="com.unipay.controller.PaymentStatisticsController">
+    <Label style="-fx-font-size: 18; -fx-font-weight: bold;" text="Statistiques des Paiements" />
+
+    <!-- Sélection dates -->
+    <HBox spacing="20.0">
+        <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+            <Label text="Date début:" style="-fx-font-weight: bold;" />
+            <DatePicker fx:id="startDatePicker" maxWidth="Infinity" />
+        </VBox>
+        <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+            <Label text="Date fin:" style="-fx-font-weight: bold;" />
+            <DatePicker fx:id="endDatePicker" maxWidth="Infinity" />
+        </VBox>
+        <Button fx:id="generateButton" text="Générer" style="-fx-padding: 10,20,10,20; -fx-margin: 25,0,0,0;" onAction="#handleGenerate" />
+    </HBox>
+
+    <!-- Totaux par méthode -->
+    <TitledPane text="Totaux par Méthode" collapsible="false">
+        <VBox spacing="10.0" style="-fx-padding: 10;">
+            <!-- Total -->
+            <HBox spacing="20.0">
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Montant Total:" style="-fx-font-weight: bold;" />
+                    <Label fx:id="totalLabel" style="-fx-font-size: 14; -fx-font-weight: bold; -fx-text-fill: #2E7D32;" text="0.00 FCFA" />
+                </VBox>
+                <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                <ProgressBar fx:id="totalProgressBar" maxWidth="Infinity" HBox.hgrow="ALWAYS" />
+            </HBox>
+            <Separator />
+
+            <!-- Espèces -->
+            <HBox spacing="20.0">
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Espèces:" style="-fx-font-weight: bold;" />
+                    <Label fx:id="cashLabel" text="0.00 FCFA" />
+                </VBox>
+                <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                <ProgressBar fx:id="cashProgressBar" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-accent: #FFA500;" />
+            </HBox>
+
+            <!-- Virements -->
+            <HBox spacing="20.0">
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Virements:" style="-fx-font-weight: bold;" />
+                    <Label fx:id="transferLabel" text="0.00 FCFA" />
+                </VBox>
+                <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                <ProgressBar fx:id="transferProgressBar" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-accent: #0000FF;" />
+            </HBox>
+
+            <!-- Mobile Money -->
+            <HBox spacing="20.0">
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Paiement Mobile:" style="-fx-font-weight: bold;" />
+                    <Label fx:id="mobileLabel" text="0.00 FCFA" />
+                </VBox>
+                <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                <ProgressBar fx:id="mobileProgressBar" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-accent: #FF6600;" />
+            </HBox>
+
+            <!-- Cartes -->
+            <HBox spacing="20.0">
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Cartes Bancaires:" style="-fx-font-weight: bold;" />
+                    <Label fx:id="cardLabel" text="0.00 FCFA" />
+                </VBox>
+                <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                <ProgressBar fx:id="cardProgressBar" maxWidth="Infinity" HBox.hgrow="ALWAYS" style="-fx-accent: #9C27B0;" />
+            </HBox>
+        </VBox>
+    </TitledPane>
+
+    <!-- Statuts -->
+    <TitledPane text="Statut des Transactions" collapsible="false">
+        <VBox spacing="10.0" style="-fx-padding: 10;">
+            <Label fx:id="countLabel" style="-fx-font-weight: bold;" text="Total: 0 transactions" />
+            <Label fx:id="validatedLabel" style="-fx-text-fill: #2E7D32;" text="Validés: 0" />
+            <Label fx:id="pendingLabel" style="-fx-text-fill: #FFA500;" text="En attente: 0" />
+            <Label fx:id="cancelledLabel" style="-fx-text-fill: #D32F2F;" text="Annulés: 0" />
+        </VBox>
+    </TitledPane>
+
+    <!-- Détails -->
+    <TitledPane text="Détails Complets" collapsible="false">
+        <!-- ✅ FIX: Suppression prefHeight fixe pour responsivité -->
+        <TextArea fx:id="detailsArea" maxWidth="Infinity" wrapText="true" editable="false" />
+    </TitledPane>
+
+    <!-- Boutons -->
+    <HBox spacing="10.0">
+        <Button text="Exporter" style="-fx-padding: 10,20,10,20;" onAction="#handleExport" />
+        <Button text="Fermer" style="-fx-padding: 10,20,10,20;" onAction="#handleClose" />
+    </HBox>
+</VBox>

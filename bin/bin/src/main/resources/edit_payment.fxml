@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="400.0" prefWidth="500.0" maxWidth="Infinity" spacing="15.0" style="-fx-padding: 20;" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="com.unipay.controller.EditPaymentDialogController">
+    <Label style="-fx-font-size: 16; -fx-font-weight: bold;" text="Éditer le Paiement" />
+
+    <!-- Infos paiement -->
+    <HBox spacing="10.0">
+        <Label text="N° Reçu:" style="-fx-font-weight: bold;" />
+        <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+        <TextField fx:id="receiptNumberField" maxWidth="Infinity" HBox.hgrow="ALWAYS" />
+    </HBox>
+
+    <!-- Info étudiant -->
+    <TitledPane text="Informations Étudiant" collapsible="false">
+        <VBox spacing="10.0" style="-fx-padding: 10;">
+            <HBox spacing="20.0">
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Nom:" style="-fx-font-weight: bold;" />
+                    <TextField fx:id="studentNameField" editable="false" />
+                </VBox>
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Matricule:" style="-fx-font-weight: bold;" />
+                    <TextField fx:id="studentMatriculField" editable="false" />
+                </VBox>
+            </HBox>
+            <Label fx:id="balanceLabel" style="-fx-font-size: 12; -fx-text-fill: red;" />
+        </VBox>
+    </TitledPane>
+
+    <!-- Détails paiement -->
+    <TitledPane text="Détails du Paiement" collapsible="false">
+        <VBox spacing="10.0" style="-fx-padding: 10;">
+            <HBox spacing="20.0">
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Montant:" style="-fx-font-weight: bold;" />
+                    <TextField fx:id="amountField" />
+                </VBox>
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Date:" style="-fx-font-weight: bold;" />
+                    <DatePicker fx:id="paymentDatePicker" />
+                </VBox>
+            </HBox>
+
+            <HBox spacing="20.0">
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Méthode:" style="-fx-font-weight: bold;" />
+                    <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                    <ComboBox fx:id="paymentMethodCombo" maxWidth="Infinity" />
+                </VBox>
+                <VBox spacing="5.0" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                    <Label text="Statut:" style="-fx-font-weight: bold;" />
+                    <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                    <ComboBox fx:id="statusCombo" maxWidth="Infinity" />
+                </VBox>
+            </HBox>
+
+            <VBox spacing="5.0">
+                <Label text="Notes:" style="-fx-font-weight: bold;" />
+                <!-- ✅ FIX: Suppression prefHeight fixe pour responsivité -->
+                <TextArea fx:id="notesArea" maxWidth="Infinity" wrapText="true" />
+            </VBox>
+        </VBox>
+    </TitledPane>
+
+    <!-- Boutons -->
+    <HBox spacing="10.0" style="-fx-padding: 10,0,0,0;">
+        <Button fx:id="saveButton" style="-fx-padding: 10,20,10,20; -fx-font-size: 12;" text="Enregistrer" onAction="#handleSave" />
+        <Button fx:id="cancelButton" style="-fx-padding: 10,20,10,20; -fx-font-size: 12;" text="Annuler" onAction="#handleCancel" />
+    </HBox>
+</VBox>

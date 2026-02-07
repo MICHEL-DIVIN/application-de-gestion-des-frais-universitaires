@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import java.net.URL?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" 
+            fx:controller="com.unipay.controller.EditClassDialogController">
+    
+    <stylesheets>
+        <URL value="@/css/main-style.css"/>
+        <URL value="@/css/management-style.css"/>
+        <URL value="@/css/dialog-styles.css"/>
+    </stylesheets>
+
+    <top>
+        <VBox styleClass="dialog-header" spacing="4">
+            <Label text="Gestion des Classes" styleClass="title"/>
+            <Label text="Créer ou modifier une classe académique" styleClass="subtitle"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" maxWidth="Infinity" style="-fx-padding: 20;">
+            <GridPane hgap="15" vgap="15">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="120" maxWidth="120"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <!-- ✅ FIX: Ajout rowConstraints manquantes -->
+                <rowConstraints>
+                    <RowConstraints vgrow="SOMETIMES"/>
+                    <RowConstraints vgrow="SOMETIMES"/>
+                    <RowConstraints vgrow="SOMETIMES"/>
+                    <RowConstraints vgrow="SOMETIMES"/>
+                    <RowConstraints vgrow="SOMETIMES"/>
+                    <RowConstraints vgrow="SOMETIMES"/>
+                    <RowConstraints vgrow="SOMETIMES"/>
+                </rowConstraints>
+
+                <!-- Nom -->
+                <Label text="Nom:" GridPane.rowIndex="0" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold;"/>
+                <TextField fx:id="nameField" GridPane.rowIndex="0" GridPane.columnIndex="1"
+                          promptText="Entrez le nom de la classe"/>
+
+                <!-- Code -->
+                <Label text="Code:" GridPane.rowIndex="1" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold;"/>
+                <TextField fx:id="codeField" GridPane.rowIndex="1" GridPane.columnIndex="1"
+                          promptText="Ex: INFOL1-001"/>
+
+                <!-- Niveau -->
+                <Label text="Niveau:" GridPane.rowIndex="2" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold;"/>
+                <ComboBox fx:id="levelCombo" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <!-- Département -->
+                <Label text="Département:" GridPane.rowIndex="3" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold;"/>
+                <ComboBox fx:id="departmentCombo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                <!-- Frais -->
+                <Label text="Frais Annuels:" GridPane.rowIndex="4" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold;"/>
+                <TextField fx:id="feeField" GridPane.rowIndex="4" GridPane.columnIndex="1"
+                          promptText="0.00" alignment="CENTER_RIGHT"/>
+
+                <!-- Année Académique -->
+                <Label text="Année Académique:" GridPane.rowIndex="5" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold;"/>
+                <ComboBox fx:id="academicYearCombo" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+                <!-- Actif -->
+                <Label text="Actif:" GridPane.rowIndex="6" GridPane.columnIndex="0"
+                       style="-fx-font-weight: bold;"/>
+                <CheckBox fx:id="activeCheckbox" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+            </GridPane>
+
+            <!-- Zone d'erreur -->
+            <VBox style="-fx-border-color: #ffcccc; -fx-border-radius: 5; -fx-padding: 10;">
+                <Label fx:id="errorLabel" text="" wrapText="true"
+                       style="-fx-text-fill: #cc0000;"/>
+            </VBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 15; -fx-alignment: CENTER_RIGHT;">
+            <Button fx:id="saveButton" text="Enregistrer" onAction="#handleSave"
+                   style="-fx-padding: 10 30; -fx-font-size: 12; -fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+            <Button fx:id="cancelButton" text="Annuler" onAction="#handleCancel"
+                   style="-fx-padding: 10 30; -fx-font-size: 12;"/>
+        </HBox>
+    </bottom>
+</BorderPane>

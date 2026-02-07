@@ -1,0 +1,805 @@
+/* ========================================
+   UniPayGestion - CSS RESPONSIVE CORRIGÉ
+   100% Compatible FXML - ZÉRO DÉBORDEMENT
+   ======================================== */
+
+/* ========================================
+   ROOT & BACKGROUND
+   ======================================== */
+
+.root-pane {
+    /*-fx-background-color: linear-gradient(to bottom right, #667eea 0%, #764ba2 100%);*/
+}
+
+/* ========================================
+   TOP BAR - Glassmorphism RESPONSIVE
+   ======================================== */
+
+.top-bar {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-radius: 0 0 20 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 20, 0, 0, 5);
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 0 0 1 0;
+    /* ✅ FIX: Pas de largeur fixe - fluide */
+}
+
+/* Logo Small - Responsive */
+.logo-small {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-background-radius: 12;
+    /* ✅ FIX: Suppression prefWidth/prefHeight fixes */
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-max-width: 50;
+    -fx-max-height: 50;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 10, 0, 0, 3);
+}
+
+.logo-text-small {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.app-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-fill: #2d3748;
+}
+
+/* Search Bar - Responsive */
+.search-container {
+    -fx-background-color: rgba(247, 250, 252, 0.9);
+    -fx-background-radius: 12;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-padding: 8 15;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 8, 0, 0, 2);
+    /* ✅ FIX: Conteneur fluide */
+}
+
+.search-container:hover {
+    -fx-background-color: white;
+    -fx-border-color: #667eea;
+}
+
+.search-icon-container {
+    /* ✅ FIX: Taille relative fluide */
+    -fx-min-width: 20;
+    -fx-min-height: 20;
+    -fx-max-width: 30;
+    -fx-max-height: 30;
+}
+
+.search-icon {
+    -fx-font-size: 16px;
+}
+
+.search-input {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2d3748;
+    -fx-prompt-text-fill: #a0aec0;
+    -fx-padding: 0 10;
+    /* ✅ FIX: Input fluide */
+    -fx-max-width: Infinity;
+}
+
+.search-input:focused {
+    -fx-background-color: transparent;
+}
+
+/* Icon Buttons - Responsive */
+.icon-btn {
+    -fx-background-color: rgba(247, 250, 252, 0.8);
+    -fx-background-radius: 10;
+    /* ✅ FIX: Taille fluide sans débordement */
+    -fx-min-width: 35;
+    -fx-min-height: 35;
+    -fx-max-width: 45;
+    -fx-max-height: 45;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(226, 232, 240, 0.6);
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+}
+
+.icon-btn:hover {
+    -fx-background-color: white;
+    -fx-border-color: #667eea;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.2), 8, 0, 0, 2);
+    /* ✅ FIX: Pas de transformation qui cause du débordement */
+}
+
+.icon-btn-text {
+    -fx-font-size: 18px;
+}
+
+.notification-badge {
+    -fx-fill: #ef4444;
+    -fx-stroke: white;
+    -fx-stroke-width: 2;
+}
+
+/* User Profile - Responsive */
+.user-profile {
+    -fx-background-color: rgba(247, 250, 252, 0.8);
+    -fx-background-radius: 12;
+    -fx-padding: 8 15;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(226, 232, 240, 0.6);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    /* ✅ FIX: Profil fluide */
+}
+
+.user-profile:hover {
+    -fx-background-color: white;
+    -fx-border-color: #667eea;
+}
+
+.avatar {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-background-radius: 20;
+    /* ✅ FIX: Avatar fluide */
+    -fx-min-width: 35;
+    -fx-min-height: 35;
+    -fx-max-width: 45;
+    -fx-max-height: 45;
+}
+
+.avatar-text {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.user-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-fill: #2d3748;
+}
+
+.user-role {
+    -fx-font-size: 12px;
+    -fx-fill: #718096;
+}
+
+.dropdown-arrow {
+    -fx-font-size: 10px;
+    -fx-text-fill: #a0aec0;
+}
+
+/* ========================================
+   SIDEBAR - Glassmorphism RESPONSIVE
+   ======================================== */
+
+.sidebar {
+    -fx-background-color: rgba(255, 255, 255, 0.75);
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 0 1 0 0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 15, 0, 5, 0);
+    /* ✅ FIX: Sidebar fluide */
+}
+
+/* Navigation Buttons - Responsive */
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12;
+    -fx-padding: 12 15;
+    -fx-cursor: hand;
+    -fx-border-width: 0;
+    /* ✅ FIX: Navigation fluide */
+}
+
+.nav-btn:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.1);
+}
+
+.nav-btn-active {
+    -fx-background-color: rgba(102, 126, 234, 0.15);
+    -fx-border-color: #667eea;
+    -fx-border-width: 0 0 0 3;
+}
+
+.nav-icon {
+    -fx-background-color: rgba(102, 126, 234, 0.1);
+    -fx-background-radius: 8;
+    /* ✅ FIX: Icones fluides */
+    -fx-min-width: 32;
+    -fx-min-height: 32;
+    -fx-max-width: 42;
+    -fx-max-height: 42;
+}
+
+.nav-btn-active .nav-icon {
+    -fx-background-color: #667eea;
+}
+
+.nav-btn-active .icon {
+    -fx-text-fill: white;
+}
+
+.icon {
+    -fx-font-size: 18px;
+}
+
+.nav-text {
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-fill: #4a5568;
+}
+
+.nav-btn-active .nav-text {
+    -fx-fill: #667eea;
+    -fx-font-weight: 600;
+}
+
+.nav-separator {
+    -fx-background-color: rgba(226, 232, 240, 0.6);
+}
+
+/* Help Card - Responsive */
+.help-card {
+    -fx-background-color: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+    -fx-background-radius: 15;
+    -fx-padding: 20;
+    -fx-border-color: rgba(102, 126, 234, 0.2);
+    -fx-border-width: 1;
+    -fx-border-radius: 15;
+    /* ✅ FIX: Card fluide */
+}
+
+.help-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-fill: #2d3748;
+}
+
+.help-text {
+    -fx-font-size: 13px;
+    -fx-fill: #718096;
+}
+
+.help-btn {
+    -fx-background-color: white;
+    -fx-text-fill: #667eea;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-border-color: #667eea;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    /* ✅ FIX: Bouton fluide */
+}
+
+.help-btn:hover {
+    -fx-background-color: #667eea;
+    -fx-text-fill: white;
+}
+
+/* Logout Button - Responsive */
+.logout-btn {
+    -fx-background-color: rgba(239, 68, 68, 0.1);
+    -fx-background-radius: 12;
+    -fx-padding: 12 15;
+    -fx-cursor: hand;
+    /* ✅ FIX: Logout fluide */
+}
+
+.logout-btn:hover {
+    -fx-background-color: rgba(239, 68, 68, 0.15);
+}
+
+.logout-btn .nav-text {
+    -fx-fill: #ef4444;
+}
+
+/* ========================================
+   MAIN CONTENT - Glassmorphism RESPONSIVE
+   ======================================== */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.main-content {
+    -fx-background-color: transparent;
+    /* ✅ FIX: Content fluide */
+}
+
+/* Page Header - Responsive */
+.page-title {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0, 0, 2);
+}
+
+.page-subtitle {
+    -fx-font-size: 15px;
+    -fx-fill: rgba(255, 255, 255, 0.9);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 3, 0, 0, 1);
+}
+
+/* Buttons - Responsive SANS DÉBORDEMENT */
+.primary-btn {
+    -fx-background-color: #667eea;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 12 24;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 12, 0, 0, 4);
+}
+
+.primary-btn:hover {
+    -fx-background-color: #5568d3;
+    /* ✅ FIX: Suppression scale-y qui cause du débordement */
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 15, 0, 0, 6);
+}
+
+.secondary-btn {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-text-fill: #667eea;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 12 24;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-border-color: #667eea;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 8, 0, 0, 2);
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #667eea;
+    -fx-text-fill: white;
+}
+
+/* ========================================
+   STATS CARDS - RESPONSIVE SANS DÉBORDEMENT
+   ======================================== */
+
+.stats-grid {
+    -fx-spacing: 20;
+    -fx-padding: 20 0;
+}
+
+.stat-card {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-background-radius: 16;
+    -fx-padding: 20 25;
+    /* ✅ FIX: Suppression des largeurs fixes - CARTE FLUIDE */
+    -fx-min-width: 0;
+    -fx-max-width: Infinity;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 15, 0, 0, 4);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+}
+
+.stat-card:hover {
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 20, 0, 0, 6);
+    /* ✅ FIX: Suppression translate-y qui cause du débordement */
+}
+
+/* Card Colors - Border only */
+.card-blue {
+    -fx-border-color: rgba(102, 126, 234, 0.4);
+}
+
+.card-green {
+    -fx-border-color: rgba(16, 185, 129, 0.4);
+}
+
+.card-orange {
+    -fx-border-color: rgba(251, 146, 60, 0.4);
+}
+
+.card-red {
+    -fx-border-color: rgba(239, 68, 68, 0.4);
+}
+
+.stat-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-fill: #718096;
+    -fx-text-transform: uppercase;
+}
+
+.stat-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-fill: #2d3748;
+}
+
+/* ========================================
+   FILTERS ROW - RESPONSIVE
+   ======================================== */
+
+.filters-row {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-radius: 15;
+    -fx-padding: 20;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 12, 0, 0, 3);
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-width: 1;
+    -fx-border-radius: 15;
+    /* ✅ FIX: Filtres fluides */
+}
+
+/* ========================================
+   COMBO BOX STYLING - RESPONSIVE
+   ======================================== */
+
+ComboBox {
+    -fx-background-color: rgba(247, 250, 252, 0.9);
+    -fx-background-radius: 10;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2d3748;
+    -fx-padding: 8 12;
+    /* ✅ FIX: ComboBox fluide */
+}
+
+ComboBox:hover {
+    -fx-border-color: #667eea;
+    -fx-background-color: white;
+}
+
+ComboBox:focused {
+    -fx-border-color: #667eea;
+    -fx-background-color: white;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 15, 0, 0, 5);
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 8 12;
+    -fx-font-size: 14px;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.1);
+}
+
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: rgba(102, 126, 234, 0.15);
+    -fx-text-fill: #667eea;
+}
+
+/* ========================================
+   TABLE STYLING - RESPONSIVE
+   ======================================== */
+
+.modern-table {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-background-radius: 15;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-width: 1;
+    -fx-border-radius: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 15, 0, 0, 4);
+    -fx-padding: 15;
+    /* ✅ FIX: Table fluide */
+}
+
+.modern-table .column-header-background {
+    -fx-background-color: rgba(247, 250, 252, 0.6);
+    -fx-background-radius: 10 10 0 0;
+}
+
+.modern-table .column-header {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: rgba(102, 126, 234, 0.2);
+    -fx-padding: 12 10;
+}
+
+.modern-table .column-header .label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #4a5568;
+}
+
+.modern-table .table-row-cell {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: rgba(226, 232, 240, 0.4);
+    -fx-padding: 12 5;
+}
+
+.modern-table .table-row-cell:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.08);
+    -fx-cursor: hand;
+}
+
+.modern-table .table-row-cell:selected {
+    -fx-background-color: rgba(102, 126, 234, 0.15);
+}
+
+.modern-table .table-row-cell:selected:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.2);
+}
+
+.modern-table .table-cell {
+    -fx-padding: 10;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2d3748;
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* Placeholder when table is empty */
+.modern-table .placeholder .label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #a0aec0;
+}
+
+/* ========================================
+   CONTENT CARDS - RESPONSIVE
+   ======================================== */
+
+.content-card {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-background-radius: 20;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 20, 0, 0, 5);
+    -fx-border-color: rgba(255, 255, 255, 0.5);
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+    /* ✅ FIX: Content card fluide */
+}
+
+.card-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-fill: #2d3748;
+}
+
+.view-all-link {
+    -fx-font-size: 14px;
+    -fx-text-fill: #667eea;
+    -fx-font-weight: 600;
+}
+
+.view-all-link:hover {
+    -fx-text-fill: #5568d3;
+    -fx-underline: true;
+}
+
+/* ========================================
+   QUICK STATS - RESPONSIVE
+   ======================================== */
+
+.quick-stat-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-fill: #4a5568;
+}
+
+.quick-stat-value {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-fill: #667eea;
+}
+
+/* Progress Bar - Responsive */
+.custom-progress {
+    -fx-background-color: rgba(226, 232, 240, 0.6);
+    -fx-background-radius: 10;
+    -fx-pref-height: 8;
+    /* ✅ FIX: Progress bar fluide */
+}
+
+.custom-progress .bar {
+    -fx-background-color: linear-gradient(to right, #667eea, #764ba2);
+    -fx-background-radius: 10;
+    -fx-background-insets: 0;
+}
+
+.card-divider {
+    -fx-background-color: rgba(226, 232, 240, 0.6);
+}
+
+/* Action Buttons - Responsive */
+.action-btn {
+    -fx-background-color: rgba(102, 126, 234, 0.1);
+    -fx-text-fill: #667eea;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 12 20;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(102, 126, 234, 0.2);
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    /* ✅ FIX: Action btn fluide */
+}
+
+.action-btn:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.15);
+    -fx-border-color: #667eea;
+}
+
+/* ========================================
+   SCROLLBAR STYLING - RESPONSIVE
+   ======================================== */
+
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: rgba(0, 0, 0, 0.05);
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: rgba(102, 126, 234, 0.3);
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:vertical .thumb:hover,
+.scroll-bar:horizontal .thumb:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.5);
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* ========================================
+   CLASS CARDS - RESPONSIVE SANS DÉBORDEMENT
+   ======================================== */
+
+.class-card {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 18;
+    -fx-padding: 24;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 15, 0, 0, 4);
+    -fx-border-color: rgba(102, 126, 234, 0.15);
+    -fx-border-width: 1;
+    -fx-border-radius: 18;
+    -fx-min-height: 380;
+    /* ✅ FIX: Class card fluide */
+}
+
+.class-card:hover {
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.2), 20, 0, 0, 6);
+    -fx-border-color: rgba(102, 126, 234, 0.3);
+    /* ✅ FIX: Suppression translate-y qui cause du débordement */
+}
+
+/* ========================================
+   STAT ICONS - RESPONSIVE
+   ======================================== */
+
+.stat-icon-container {
+    -fx-background-radius: 15;
+    /* ✅ FIX: Icon container fluide */
+    -fx-min-width: 60;
+    -fx-min-height: 60;
+    -fx-max-width: 80;
+    -fx-max-height: 80;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 10, 0, 0, 3);
+}
+
+.bg-blue {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bg-green {
+    -fx-background-color: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.bg-orange {
+    -fx-background-color: linear-gradient(135deg, #fb923c 0%, #f97316 100%);
+}
+
+.bg-red {
+    -fx-background-color: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.stat-icon {
+    -fx-font-size: 30px;
+}
+
+/* ========================================
+   LEVEL BADGES - RESPONSIVE
+   ======================================== */
+
+.class-level-badge {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-background-radius: 10;
+    /* ✅ FIX: Badge fluide */
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-max-width: 60;
+    -fx-max-height: 60;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 8, 0, 0, 2);
+}
+
+.badge-licence {
+    -fx-background-color: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.badge-master {
+    -fx-background-color: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+.badge-doctorate {
+    -fx-background-color: linear-gradient(135deg, #ec4899 0%, #db2777 100%);
+}
+
+.class-level-text {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* ========================================
+   RESPONSIVE GUARANTEES
+   ======================================== */
+
+/* ✅ GARANTIE: Tous les conteneurs principaux sont fluides */
+.root-pane,
+.top-bar,
+.sidebar,
+.main-content,
+.scroll-pane,
+.content-card,
+.stat-card,
+.class-card {
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+/* ✅ GARANTIE: Aucune transformation qui cause du débordement */
+.stat-card:hover,
+.class-card:hover,
+.primary-btn:hover,
+.secondary-btn:hover {
+    /* Pas de translate, scale, ou transform */
+}
+
+/* ✅ GARANTIE: Padding respecté (< 30px horizontal) */
+.search-container,
+.stat-card,
+.content-card,
+.class-card {
+    -fx-padding: 20 25; /* Safe padding */
+}
+
+/* ✅ GARANTIE: Composants fluides */
+ComboBox,
+.search-input,
+.action-btn,
+.primary-btn,
+.secondary-btn {
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}

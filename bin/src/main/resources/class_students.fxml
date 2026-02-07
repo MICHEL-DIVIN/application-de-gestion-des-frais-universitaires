@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import java.net.URL?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.unipay.controller.ClassStudentsController">
+    
+    <stylesheets>
+        <URL value="@/css/main-style.css"/>
+        <URL value="@/css/management-style.css"/>
+        <URL value="@/css/dialog-styles.css"/>
+    </stylesheets>
+
+    <top>
+        <VBox styleClass="dialog-header" spacing="4">
+            <Label text="Gestion des Étudiants" styleClass="title"/>
+            <Label fx:id="classNameLabel" text="Classe" styleClass="subtitle"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+            <!-- Statistiques de la classe -->
+            <GridPane hgap="20" vgap="15">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="25"/>
+                    <ColumnConstraints percentWidth="25"/>
+                    <ColumnConstraints percentWidth="25"/>
+                    <ColumnConstraints percentWidth="25"/>
+                </columnConstraints>
+
+                <!-- Total Étudiants -->
+                <VBox spacing="5" style="-fx-border-color: #e0e0e0; -fx-border-radius: 5; -fx-padding: 10;"
+                      GridPane.rowIndex="0" GridPane.columnIndex="0">
+                    <Label text="Total Étudiants" style="-fx-text-fill: #666; -fx-font-size: 10;"/>
+                    <Label fx:id="totalStudentsLabel" text="0" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+                </VBox>
+
+                <!-- Étudiants Actifs -->
+                <VBox spacing="5" style="-fx-border-color: #4CAF50; -fx-border-radius: 5; -fx-padding: 10;"
+                      GridPane.rowIndex="0" GridPane.columnIndex="1">
+                    <Label text="Actifs" style="-fx-text-fill: #4CAF50; -fx-font-size: 10; -fx-font-weight: bold;"/>
+                    <Label fx:id="activeStudentsLabel" text="0" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-text-fill: #4CAF50;"/>
+                </VBox>
+
+                <!-- Étudiants Non Payés -->
+                <VBox spacing="5" style="-fx-border-color: #FF9800; -fx-border-radius: 5; -fx-padding: 10;"
+                      GridPane.rowIndex="0" GridPane.columnIndex="2">
+                    <Label text="En Attente" style="-fx-text-fill: #FF9800; -fx-font-size: 10; -fx-font-weight: bold;"/>
+                    <Label fx:id="unpaidStudentsLabel" text="0" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-text-fill: #FF9800;"/>
+                </VBox>
+            </GridPane>
+
+            <!-- Barre de recherche et filtres -->
+            <HBox spacing="10" style="-fx-padding: 10; -fx-border-color: #e0e0e0; -fx-border-radius: 5;">
+                <TextField fx:id="searchField" promptText="Rechercher par nom ou numéro de matricule..."
+                          prefWidth="300" onKeyReleased="#handleSearch"/>
+                <ComboBox fx:id="statusFilterCombo" onAction="#handleSearch" prefWidth="150"/>
+                <Button fx:id="refreshButton" text="Rafraîchir" onAction="#handleRefresh"
+                       style="-fx-padding: 8 15;"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="removeStudentButton" text="Retirer" onAction="#handleRemoveStudent"
+                       style="-fx-padding: 8 15; -fx-background-color: #FF5252; -fx-text-fill: white;"/>
+            </HBox>
+
+            <!-- Tableau des étudiants -->
+            <TableView fx:id="studentsTable" prefHeight="400">
+                <columns>
+                    <TableColumn fx:id="nameColumn" text="Nom" prefWidth="200"/>
+                    <TableColumn fx:id="registrationColumn" text="Numéro de Matricule" prefWidth="150"/>
+                    <TableColumn fx:id="balanceColumn" text="Solde" prefWidth="100"/>
+                    <TableColumn fx:id="statusColumn" text="Statut" prefWidth="100"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 15; -fx-alignment: CENTER_RIGHT;">
+            <Button fx:id="closeButton" text="Fermer" onAction="#handleClose"
+                   style="-fx-padding: 10 30; -fx-font-size: 12;"/>
+        </HBox>
+    </bottom>
+</BorderPane>

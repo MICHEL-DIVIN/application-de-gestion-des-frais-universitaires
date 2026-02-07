@@ -1,0 +1,812 @@
+/* ========================================
+   UniPayGestion - Dashboard CSS Professionnel
+   Design Moderne - 100% Responsive & Compatible JavaFX
+   ✅ CORRECTIONS APPLIQUÉES POUR RESPONSIVE
+   ======================================== */
+
+/* ========================================
+   ✅ CORRECTION CSS #1: ROOT & BASE
+   ======================================== */
+
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ========================================
+   TOP BAR
+   ======================================== */
+
+.top-bar {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 0 0 25 25;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 25, 0, 0, 5);
+    -fx-min-height: 90;
+}
+
+/* Logo */
+.logo-small {
+    -fx-background-color: linear-gradient(to bottom right, #FF6B6B 0%, #FF8E53 100%);
+    -fx-background-radius: 15;
+    -fx-pref-width: 50;
+    -fx-pref-height: 50;
+    -fx-min-width: 50;
+    -fx-min-height: 50;
+    -fx-max-width: 50;
+    -fx-max-height: 50;
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.5), 15, 0, 0, 5);
+}
+
+.logo-text-small {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.app-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-fill: #2d3436;
+}
+
+/* Search Bar */
+.search-container {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 15;
+    -fx-padding: 10 20 10 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 10, 0, 0, 3);
+}
+
+.search-container:hover {
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 15, 0, 0, 5);
+}
+
+.search-icon-container {
+    -fx-padding: 0 5 0 0;
+}
+
+.search-icon {
+    -fx-font-size: 18px;
+    -fx-text-fill: #636e72;
+}
+
+.search-input {
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2d3436;
+    -fx-prompt-text-fill: #b2bec3;
+    -fx-padding: 0 15 0 15;
+    -fx-background-insets: 0;
+    -fx-border-width: 0;
+}
+
+.search-input:focused {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+/* Icon Buttons */
+.icon-btn {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 12;
+    -fx-pref-width: 45;
+    -fx-pref-height: 45;
+    -fx-min-width: 45;
+    -fx-min-height: 45;
+    -fx-cursor: hand;
+}
+
+.icon-btn:hover {
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 12, 0, 0, 3);
+}
+
+.icon-btn-text {
+    -fx-font-size: 20px;
+}
+
+.notification-badge {
+    -fx-fill: #ff4757;
+    -fx-stroke: white;
+    -fx-stroke-width: 2.5;
+}
+
+/* User Profile */
+.user-profile {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 15;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+
+.user-profile:hover {
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 15, 0, 0, 5);
+}
+
+.avatar {
+    -fx-background-color: linear-gradient(to bottom right, #FF6B6B 0%, #FF8E53 100%);
+    -fx-background-radius: 22;
+    -fx-pref-width: 44;
+    -fx-pref-height: 44;
+    -fx-min-width: 44;
+    -fx-min-height: 44;
+    -fx-max-width: 44;
+    -fx-max-height: 44;
+}
+
+.avatar-text {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.user-name {
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-fill: #2d3436;
+}
+
+.user-role {
+    -fx-font-size: 13px;
+    -fx-fill: #636e72;
+    -fx-font-weight: 500;
+}
+
+.dropdown-arrow {
+    -fx-font-size: 11px;
+    -fx-text-fill: #b2bec3;
+}
+
+/* ========================================
+   SIDEBAR
+   ======================================== */
+
+.sidebar {
+    -fx-background-color: #2d3436;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 20, 0, 5, 0);
+    -fx-min-width: 250;
+    -fx-pref-width: 250;
+    -fx-max-width: 250;
+}
+
+/* Navigation Buttons */
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12;
+    -fx-padding: 14 18 14 18;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.nav-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+}
+
+.nav-btn-active {
+    -fx-background-color: rgba(255, 107, 107, 0.2);
+    -fx-border-color: #FF6B6B;
+    -fx-border-width: 0 0 0 4;
+}
+
+.nav-icon {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 10;
+    -fx-pref-width: 42;
+    -fx-pref-height: 42;
+    -fx-min-width: 42;
+    -fx-min-height: 42;
+}
+
+.nav-btn-active .nav-icon {
+    -fx-background-color: linear-gradient(to bottom right, #FF6B6B 0%, #FF8E53 100%);
+}
+
+.icon {
+    -fx-font-size: 20px;
+    -fx-text-fill: #b2bec3;
+}
+
+.nav-btn-active .icon {
+    -fx-text-fill: white;
+}
+
+.nav-text {
+    -fx-font-size: 15px;
+    -fx-font-weight: 500;
+    -fx-fill: #b2bec3;
+}
+
+.nav-btn-active .nav-text {
+    -fx-fill: #ffffff;
+    -fx-font-weight: 600;
+}
+
+.nav-btn:hover .nav-text {
+    -fx-fill: #ffffff;
+}
+
+.nav-separator {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Help Card */
+.help-card {
+    -fx-background-color: rgba(255, 107, 107, 0.15);
+    -fx-background-radius: 18;
+    -fx-padding: 22 22 22 22;
+    -fx-border-color: rgba(255, 107, 107, 0.3);
+    -fx-border-width: 1;
+    -fx-border-radius: 18;
+}
+
+.help-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-fill: #ffffff;
+}
+
+.help-text {
+    -fx-font-size: 13px;
+    -fx-fill: rgba(255, 255, 255, 0.8);
+}
+
+.help-btn {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 12 22 12 22;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+}
+
+.help-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Logout Button */
+.logout-btn {
+    -fx-background-color: rgba(255, 71, 87, 0.15);
+    -fx-background-radius: 12;
+    -fx-padding: 14 18 14 18;
+    -fx-cursor: hand;
+}
+
+.logout-btn:hover {
+    -fx-background-color: rgba(255, 71, 87, 0.25);
+}
+
+.logout-btn .nav-text {
+    -fx-fill: #ff4757;
+}
+
+.logout-btn .icon {
+    -fx-text-fill: #ff4757;
+}
+
+/* ========================================
+   ✅ CORRECTION CSS #2: MAIN CONTENT RESPONSIVE
+   ======================================== */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ✅ IMPORTANT: max-width: 100% permet l'adaptation */
+.main-content {
+    -fx-background-color: #f5f6fa;
+    -fx-max-width: 100%;
+}
+
+/* Page Header */
+.page-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-fill: #2d3436;
+}
+
+.page-subtitle {
+    -fx-font-size: 16px;
+    -fx-fill: #636e72;
+}
+
+/* Buttons */
+.primary-btn {
+    -fx-background-color: linear-gradient(to bottom right, #FF6B6B 0%, #FF8E53 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-padding: 14 28 14 28;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.5), 15, 0, 0, 5);
+}
+
+.primary-btn:hover {
+    -fx-background-color: linear-gradient(to bottom right, #ff5252 0%, #ff7043 100%);
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.7), 20, 0, 0, 8);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.secondary-btn {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #FF6B6B;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-padding: 14 28 14 28;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 12, 0, 0, 4);
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #FF6B6B;
+    -fx-text-fill: white;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Version compacte pour header */
+.secondary-btn-small {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #FF6B6B;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 10, 0, 0, 3);
+}
+
+.secondary-btn-small:hover {
+    -fx-background-color: #FF6B6B;
+    -fx-text-fill: white;
+}
+
+/* ========================================
+   ✅ CORRECTION CSS #3: STATS CARDS RESPONSIVE
+   ======================================== */
+
+.stats-grid {
+    -fx-hgap: 25;
+    -fx-vgap: 25;
+}
+
+/* ✅ Les cartes s'adaptent maintenant grâce aux percentWidth */
+.stat-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 18;
+    -fx-padding: 20 20 20 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 20, 0, 0, 6);
+    -fx-min-height: 120;
+}
+
+.stat-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 30, 0, 0, 12);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.stat-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-fill: #636e72;
+}
+
+.stat-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-fill: #2d3436;
+}
+
+.stat-change {
+    -fx-font-size: 14px;
+    -fx-fill: #636e72;
+    -fx-font-weight: 500;
+}
+
+.stat-trend-up {
+    -fx-font-size: 18px;
+    -fx-text-fill: #00d2d3;
+    -fx-font-weight: bold;
+}
+
+.stat-trend-down {
+    -fx-font-size: 18px;
+    -fx-text-fill: #ff4757;
+    -fx-font-weight: bold;
+}
+
+.stat-trend-neutral {
+    -fx-font-size: 18px;
+    -fx-text-fill: #ffa502;
+    -fx-font-weight: bold;
+}
+
+/* Stat Icons */
+.stat-icon-container {
+    -fx-background-radius: 15;
+    -fx-pref-width: 60;
+    -fx-pref-height: 60;
+    -fx-min-width: 60;
+    -fx-min-height: 60;
+    -fx-max-width: 60;
+    -fx-max-height: 60;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 10, 0, 0, 3);
+}
+
+.bg-blue {
+    -fx-background-color: linear-gradient(to bottom right, #667eea 0%, #764ba2 100%);
+}
+
+.bg-green {
+    -fx-background-color: linear-gradient(to bottom right, #00d2d3 0%, #00b894 100%);
+}
+
+.bg-orange {
+    -fx-background-color: linear-gradient(to bottom right, #ffa502 0%, #ff6348 100%);
+}
+
+.bg-red {
+    -fx-background-color: linear-gradient(to bottom right, #ff4757 0%, #ff6b81 100%);
+}
+
+.stat-icon {
+    -fx-font-size: 28px;
+}
+
+/* ========================================
+   ✅ CORRECTION CSS #4: CONTENT CARDS RESPONSIVE
+   ======================================== */
+
+.content-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 18;
+    -fx-padding: 20 20 20 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 20, 0, 0, 6);
+    -fx-min-height: 250;
+}
+
+.content-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 28, 0, 0, 10);
+}
+
+.card-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-fill: #2d3436;
+}
+
+.view-all-link {
+    -fx-font-size: 15px;
+    -fx-text-fill: #FF6B6B;
+    -fx-font-weight: 600;
+}
+
+.view-all-link:hover {
+    -fx-text-fill: #ff5252;
+    -fx-underline: true;
+}
+
+/* ========================================
+   ✅ CORRECTION CSS #5: TABLE STYLING RESPONSIVE
+   ======================================== */
+
+.modern-table {
+    -fx-background-color: transparent;
+    -fx-table-cell-border-color: transparent;
+}
+
+.modern-table .column-header-background {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.modern-table .column-header {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: #e9ecef;
+    -fx-padding: 15 12 15 12;
+}
+
+.modern-table .column-header .label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #636e72;
+}
+
+.modern-table .table-row-cell {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #f1f3f5;
+    -fx-cell-size: 50;
+}
+
+.modern-table .table-row-cell:hover {
+    -fx-background-color: rgba(255, 107, 107, 0.05);
+}
+
+.modern-table .table-row-cell:selected {
+    -fx-background-color: rgba(255, 107, 107, 0.12);
+    -fx-text-fill: #2d3436;
+}
+
+.modern-table .table-cell {
+    -fx-padding: 12 12 12 12;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2d3436;
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* ✅ Colonnes de table adaptatives */
+.modern-table .table-column {
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* ========================================
+   QUICK STATS
+   ======================================== */
+
+.quick-stat-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-fill: #636e72;
+}
+
+.quick-stat-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-fill: #FF6B6B;
+}
+
+/* Progress Bar */
+.custom-progress {
+    -fx-background-color: #f1f3f5;
+    -fx-background-radius: 12;
+    -fx-pref-height: 10;
+}
+
+.custom-progress > .bar {
+    -fx-background-color: linear-gradient(to right, #FF6B6B, #FF8E53);
+    -fx-background-radius: 12;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.custom-progress > .track {
+    -fx-background-color: #f1f3f5;
+    -fx-background-radius: 12;
+}
+
+.card-divider {
+    -fx-background-color: #e9ecef;
+    -fx-pref-height: 1;
+}
+
+/* Action Buttons */
+.action-btn {
+    -fx-background-color: rgba(255, 107, 107, 0.1);
+    -fx-text-fill: #FF6B6B;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-padding: 14 24 14 24;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255, 107, 107, 0.2);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+}
+
+.action-btn:hover {
+    -fx-background-color: rgba(255, 107, 107, 0.2);
+    -fx-border-color: #FF6B6B;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* ========================================
+   ✅ CORRECTION CSS #6: SCROLLBAR STYLING
+   ======================================== */
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: #f1f3f5;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #dfe4ea;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.scroll-bar:vertical .thumb:hover,
+.scroll-bar:horizontal .thumb:hover {
+    -fx-background-color: #b2bec3;
+}
+
+.scroll-bar:vertical .thumb:pressed,
+.scroll-bar:horizontal .thumb:pressed {
+    -fx-background-color: #636e72;
+}
+
+.scroll-bar > .increment-button,
+.scroll-bar > .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-shape: "";
+}
+
+.scroll-bar:vertical > .increment-button > .increment-arrow,
+.scroll-bar:vertical > .decrement-button > .decrement-arrow,
+.scroll-bar:horizontal > .increment-button > .increment-arrow,
+.scroll-bar:horizontal > .decrement-button > .decrement-arrow {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-shape: "";
+}
+
+/* ========================================
+   ✅ CORRECTION CSS #7: COMBO BOX STYLING
+   ======================================== */
+
+.combo-box {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 10;
+    -fx-font-size: 14px;
+    -fx-border-color: transparent;
+}
+
+.combo-box:hover {
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.2), 10, 0, 0, 3);
+}
+
+.combo-box:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #FF6B6B;
+    -fx-border-width: 2;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2d3436;
+    -fx-padding: 8 12 8 12;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: white;
+    -fx-border-color: #e9ecef;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 15, 0, 0, 5);
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2d3436;
+    -fx-padding: 10 15 10 15;
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: rgba(255, 107, 107, 0.1);
+}
+
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: rgba(255, 107, 107, 0.2);
+    -fx-text-fill: #2d3436;
+}
+
+/* ========================================
+   FOCUS EFFECTS
+   ======================================== */
+
+.primary-btn:focused,
+.secondary-btn:focused,
+.action-btn:focused {
+    -fx-border-width: 2;
+    -fx-border-color: #FF6B6B;
+    -fx-border-radius: 12;
+}
+
+.search-input:focused {
+    -fx-border-width: 0;
+    -fx-background-insets: 0;
+}
+
+/* ========================================
+   CARD BORDERS
+   ======================================== */
+
+.card-blue {
+    -fx-border-color: transparent;
+}
+
+.card-green {
+    -fx-border-color: transparent;
+}
+
+.card-orange {
+    -fx-border-color: transparent;
+}
+
+.card-red {
+    -fx-border-color: transparent;
+}
+
+/* ========================================
+   ✅ CORRECTION CSS #8: RESPONSIVE BREAKPOINTS
+   Ces styles s'appliquent automatiquement grâce
+   aux pourcentages dans le FXML
+   ======================================== */
+
+/* Optimisation pour petits écrans */
+@media screen and (max-width: 1200px) {
+    .stat-card {
+        -fx-padding: 20 20 20 20;
+    }
+    
+    .stat-value {
+        -fx-font-size: 28px;
+    }
+    
+    .page-title {
+        -fx-font-size: 28px;
+    }
+}
+
+/* ========================================
+   ✅ ANIMATIONS & TRANSITIONS
+   ======================================== */
+
+.primary-btn,
+.secondary-btn,
+.action-btn,
+.icon-btn,
+.nav-btn {
+    -fx-transition: all 0.3s ease;
+}
+
+.stat-card,
+.content-card {
+    -fx-transition: all 0.3s ease;
+}
+
+/* ========================================
+   ✅ UTILITIES
+   ======================================== */
+
+.text-ellipsis {
+    -fx-text-overrun: ellipsis;
+}
+
+.no-padding {
+    -fx-padding: 0;
+}
+
+.no-margin {
+    -fx-spacing: 0;
+}

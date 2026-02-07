@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1200.0" styleClass="root-pane" stylesheets="@css/login%20css.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.unipay.controller.LoginController">
+
+    <!-- Split Container -->
+    <HBox AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+        
+        <!-- Left Panel - Branding -->
+        <VBox prefWidth="500" styleClass="left-panel">
+            <VBox alignment="CENTER" spacing="30" styleClass="brand-container">
+                <!-- Logo Placeholder -->
+                <StackPane styleClass="logo-container">
+                    <Label styleClass="logo-placeholder" text="UniPayGestion" />
+                </StackPane>
+                
+                <VBox alignment="CENTER" spacing="15">
+                    <Text styleClass="brand-title" />
+                    <Text styleClass="brand-subtitle" text="Système de gestion des frais universitaires" textAlignment="CENTER" wrappingWidth="350" />
+                </VBox>
+                
+                <VBox alignment="CENTER_LEFT" spacing="20" styleClass="features-box">
+                    <HBox alignment="CENTER_LEFT" spacing="15">
+                        <StackPane styleClass="feature-icon">
+                            <Label styleClass="icon-check" text="✓" />
+                        </StackPane>
+                        <Text styleClass="feature-text" text="Gestion complète des étudiants" />
+                    </HBox>
+                    
+                    <HBox alignment="CENTER_LEFT" spacing="15">
+                        <StackPane styleClass="feature-icon">
+                            <Label styleClass="icon-check" text="✓" />
+                        </StackPane>
+                        <Text styleClass="feature-text" text="Suivi des paiements en temps réel" />
+                    </HBox>
+                    
+                    <HBox alignment="CENTER_LEFT" spacing="15">
+                        <StackPane styleClass="feature-icon">
+                            <Label styleClass="icon-check" text="✓" />
+                        </StackPane>
+                        <Text styleClass="feature-text" text="Génération automatique de reçus" />
+                    </HBox>
+                    
+                    <HBox alignment="CENTER_LEFT" spacing="15">
+                        <StackPane styleClass="feature-icon">
+                            <Label styleClass="icon-check" text="✓" />
+                        </StackPane>
+                        <Text styleClass="feature-text" text="Sécurité et confidentialité garanties" />
+                    </HBox>
+                </VBox>
+            </VBox>
+        </VBox>
+        
+        <!-- Right Panel - Login Form -->
+        <VBox alignment="CENTER" prefWidth="700" styleClass="right-panel">
+            <VBox maxWidth="450" spacing="30" styleClass="login-container">
+                
+                <!-- Header -->
+                <VBox alignment="CENTER" spacing="10">
+                    <Text styleClass="login-title" text="Connexion" />
+                    <Text styleClass="login-subtitle" text="Connectez-vous à votre compte" />
+                </VBox>
+                
+                <!-- Login Form -->
+                <VBox spacing="25" styleClass="form-container">
+                    
+                    <!-- Username Field -->
+                    <VBox spacing="8">
+                        <Label styleClass="field-label" text="Nom d'utilisateur" />
+                        <HBox alignment="CENTER_LEFT" styleClass="input-container">
+                            <StackPane styleClass="input-icon">
+                                <!-- Icon Placeholder -->
+                                <Label styleClass="icon" text="👤" />
+                            </StackPane>
+                            <TextField fx:id="usernameField" promptText="Entrez votre nom d'utilisateur" styleClass="modern-input" />
+                        </HBox>
+                    </VBox>
+                    
+                    <!-- Password Field -->
+                    <VBox spacing="8">
+                        <Label styleClass="field-label" text="Mot de passe" />
+                        <HBox alignment="CENTER_LEFT" styleClass="input-container">
+                            <StackPane styleClass="input-icon">
+                                <!-- Icon Placeholder -->
+                                <Label styleClass="icon" text="🔒" />
+                            </StackPane>
+                            <PasswordField fx:id="passwordField" promptText="Entrez votre mot de passe" styleClass="modern-input" />
+                        </HBox>
+                    </VBox>
+                    
+                    <!-- Remember Me & Forgot Password -->
+                    <HBox alignment="CENTER" spacing="100">
+                        <CheckBox styleClass="remember-checkbox" text="Se souvenir de moi" />
+                        <Hyperlink styleClass="forgot-link" text="Mot de passe oublié ?" />
+                    </HBox>
+                    
+                    <!-- Login Button -->
+                    <Button fx:id="loginButton" maxWidth="Infinity" onAction="#handleLogin" styleClass="login-btn" text="Se connecter" />
+                    
+                    <!-- Divider -->
+                    <HBox alignment="CENTER" spacing="10" styleClass="divider-container">
+                        <Separator styleClass="divider-line" HBox.hgrow="ALWAYS" />
+                        <Text styleClass="divider-text" text="OU" />
+                        <Separator styleClass="divider-line" HBox.hgrow="ALWAYS" />
+                    </HBox>
+                    
+                    <!-- Register Link -->
+                    <HBox alignment="CENTER" spacing="8">
+                        <Text styleClass="register-text" text="Vous n'avez pas de compte ?" />
+                        <Hyperlink onAction="#handleRegister" styleClass="register-link" text="S'inscrire" />
+                    </HBox>
+                </VBox>
+                
+                <!-- Error Message -->
+                <Label fx:id="errorLabel" managed="false" styleClass="error-label" visible="false" />
+                
+            </VBox>
+        </VBox>
+        
+    </HBox>
+    
+    <!-- Close Button -->
+    <Button onAction="#handleClose" styleClass="close-btn" text="✕" AnchorPane.rightAnchor="15" AnchorPane.topAnchor="15" />
+    
+</AnchorPane>

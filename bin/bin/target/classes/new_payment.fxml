@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="600.0" prefWidth="594.0" stylesheets="@css/new_payment_dialog.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.unipay.controller.NewPaymentDialogController">
+
+    <!-- HEADER -->
+    <top>
+        <VBox spacing="20" styleClass="dialog-header">
+            <padding>
+                <Insets bottom="20" left="30" right="30" top="20" />
+            </padding>
+            <Label styleClass="dialog-title" text="Enregistrer un nouveau paiement" />
+            <Label fx:id="errorLabel" styleClass="error-label" text="Erreur" visible="false" wrapText="true" />
+        </VBox>
+    </top>
+
+    <!-- CONTENT -->
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED">
+            <content>
+                <VBox maxWidth="Infinity" spacing="20">
+                    <padding>
+                        <Insets bottom="20" left="30" right="30" top="0" />
+                    </padding>
+
+            <!-- Sélection classe + étudiant -->
+            <VBox spacing="12">
+                <HBox spacing="20">
+                    <VBox spacing="8">
+                        <Label styleClass="label-title" text="Classe" />
+                        <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                        <ComboBox fx:id="classCombo" maxWidth="Infinity" promptText="Toutes les classes" />
+                    </VBox>
+                    <VBox spacing="8">
+                        <Label styleClass="label-title" text="Étudiant *" />
+                        <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                        <ComboBox fx:id="studentCombo" maxWidth="Infinity" promptText="Sélectionner un étudiant..." />
+                    </VBox>
+                </HBox>
+            </VBox>
+
+            <!-- Informations étudiant -->
+            <VBox spacing="10" styleClass="info-panel">
+                <padding>
+                    <Insets bottom="15" left="15" right="15" top="15" />
+                </padding>
+                
+                <HBox spacing="40">
+                    <VBox spacing="5">
+                        <Label styleClass="label-small" text="Nom complet" />
+                        <Label fx:id="studentNameLabel" styleClass="info-value" text="-" />
+                    </VBox>
+                    <VBox spacing="5">
+                        <Label styleClass="label-small" text="Matricule" />
+                        <Label fx:id="studentMatriculeLabel" styleClass="info-value" text="-" />
+                    </VBox>
+                </HBox>
+
+                <HBox spacing="40">
+                    <VBox spacing="5">
+                        <Label styleClass="label-small" text="Solde restant" />
+                        <Label fx:id="studentBalanceLabel" styleClass="info-value" text="0.00 XAF" />
+                    </VBox>
+                    <VBox spacing="5">
+                        <Label styleClass="label-small" text="Statut" />
+                        <Label fx:id="studentStatusLabel" styleClass="info-value" text="N/A" />
+                    </VBox>
+                </HBox>
+            </VBox>
+
+            <!-- Détails du paiement -->
+            <VBox spacing="8">
+                <Label styleClass="label-title" text="Détails du paiement" />
+                
+                <!-- Montant -->
+                <VBox spacing="5">
+                    <Label styleClass="label-small" text="Montant (XAF) *" />
+                    <TextField fx:id="amountField" prefHeight="35.0" promptText="0.00" styleClass="text-input" />
+                </VBox>
+
+                <!-- Méthode de paiement -->
+                <VBox spacing="5">
+                    <Label styleClass="label-small" text="Méthode de paiement *" />
+                    <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                    <ComboBox fx:id="paymentMethodCombo" maxWidth="Infinity" />
+                </VBox>
+
+                <!-- Date de paiement -->
+                <VBox spacing="5">
+                    <Label styleClass="label-small" text="Date du paiement *" />
+                    <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                    <DatePicker fx:id="paymentDatePicker" maxWidth="Infinity" />
+                </VBox>
+
+                <!-- Mois / période payée -->
+                <VBox spacing="5">
+                    <Label styleClass="label-small" text="Mois / période payée" />
+                    <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                    <ComboBox fx:id="periodCombo" maxWidth="Infinity" promptText="Sélectionner le mois ou la période" />
+                </VBox>
+
+                <!-- Notes -->
+                <VBox spacing="5">
+                    <Label styleClass="label-small" text="Notes (optionnel)" />
+                    <!-- ✅ FIX: Suppression prefWidth fixe pour responsivité -->
+                    <TextArea fx:id="notesArea" maxWidth="Infinity" promptText="Ajouter des notes spécifiques au paiement..." wrapText="true" />
+                </VBox>
+            </VBox>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+    <!-- BUTTONS -->
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" spacing="15" styleClass="dialog-footer">
+            <padding>
+                <Insets bottom="20" left="30" right="30" top="20" />
+            </padding>
+            <Button fx:id="cancelButton" cancelButton="true" minWidth="100.0" onAction="#handleCancel" styleClass="btn-secondary" text="Annuler" />
+            <Button fx:id="saveButton" minWidth="100.0" onAction="#handleSave" styleClass="btn-primary" text="Enregistrer" />
+        </HBox>
+    </bottom>
+</BorderPane>

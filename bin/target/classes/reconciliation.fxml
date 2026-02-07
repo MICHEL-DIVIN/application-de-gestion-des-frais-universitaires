@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="600.0" prefWidth="800.0" spacing="15.0" style="-fx-padding: 15;" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="com.unipay.controller.ReconciliationController">
+    <Label style="-fx-font-size: 18; -fx-font-weight: bold;" text="Réconciliation Bancaire" />
+
+    <!-- Sélection date -->
+    <HBox spacing="20.0">
+        <VBox spacing="5.0">
+            <Label text="Date de Réconciliation:" style="-fx-font-weight: bold;" />
+            <DatePicker fx:id="reconciliationDatePicker" />
+        </VBox>
+        <Button text="Générer" style="-fx-padding: 10,20,10,20; -fx-margin: 25,0,0,0;" onAction="#handleGenerate" />
+    </HBox>
+
+    <!-- Totaux -->
+    <TitledPane text="Totaux" collapsible="false">
+        <VBox spacing="10.0" style="-fx-padding: 10;">
+            <HBox spacing="50.0">
+                <VBox spacing="5.0">
+                    <Label text="Total Système:" style="-fx-font-weight: bold;" />
+                    <TextField fx:id="systemTotalField" editable="false" prefWidth="150" />
+                </VBox>
+                <VBox spacing="5.0">
+                    <Label text="Total Bancaire:" style="-fx-font-weight: bold;" />
+                    <TextField fx:id="bankTotalField" prefWidth="150" />
+                </VBox>
+                <VBox spacing="5.0">
+                    <Label text="Variance:" style="-fx-font-weight: bold;" />
+                    <TextField fx:id="varianceField" editable="false" prefWidth="150" style="-fx-text-fill: red;" />
+                </VBox>
+            </HBox>
+            <Label fx:id="statusLabel" style="-fx-font-size: 14; -fx-font-weight: bold;" text="En attente..." />
+        </VBox>
+    </TitledPane>
+
+    <!-- Détails transactions -->
+    <TitledPane text="Transactions du Jour" collapsible="false">
+        <VBox spacing="10.0" style="-fx-padding: 10;">
+            <TableView fx:id="paymentsTable" prefHeight="200.0">
+                <columns>
+                    <TableColumn text="N° Reçu" prefWidth="120" />
+                    <TableColumn text="Étudiant" prefWidth="80" />
+                    <TableColumn text="Montant" prefWidth="100" />
+                    <TableColumn text="Méthode" prefWidth="120" />
+                    <TableColumn text="Date" prefWidth="100" />
+                </columns>
+            </TableView>
+        </VBox>
+    </TitledPane>
+
+    <!-- Boutons -->
+    <HBox spacing="10.0">
+        <Button text="Enregistrer" style="-fx-padding: 10,20,10,20;" onAction="#handleSave" />
+        <Button text="Fermer" style="-fx-padding: 10,20,10,20;" onAction="#handleClose" />
+    </HBox>
+</VBox>

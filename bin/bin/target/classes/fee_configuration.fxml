@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="com.unipay.controller.FeeConfigurationController"
+            style="-fx-font-family: 'Segoe UI'; -fx-font-size: 11;">
+
+    <stylesheets>
+        <URL value="@/css/main-style.css"/>
+        <URL value="@/css/management-style.css"/>
+        <URL value="@/css/dialog-styles.css"/>
+    </stylesheets>
+
+    <top>
+        <VBox styleClass="dialog-header" spacing="4">
+            <Label text="Configuration des Frais" styleClass="title"/>
+            <Label text="Modifier les montants de frais annuels" styleClass="subtitle"/>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox spacing="20" style="-fx-padding: 30;">
+            <!-- Configuration des montants -->
+            <VBox spacing="10" style="-fx-border-color: #2196F3; -fx-border-radius: 5; -fx-padding: 15;">
+                <Label text="Montants de frais" style="-fx-font-size: 12; -fx-font-weight: bold; -fx-text-fill: #2196F3;"/>
+
+                <GridPane hgap="20" vgap="15">
+                    <columnConstraints>
+                        <ColumnConstraints prefWidth="150"/>
+                        <ColumnConstraints hgrow="ALWAYS" maxWidth="300"/>
+                    </columnConstraints>
+
+                    <Label text="Montant total:" GridPane.rowIndex="0" GridPane.columnIndex="0"
+                           style="-fx-font-weight: bold;"/>
+                    <TextField fx:id="totalAmountField" GridPane.rowIndex="0" GridPane.columnIndex="1"
+                               promptText="Ex: 50000" alignment="CENTER_RIGHT"/>
+
+                    <Label text="Montant partiel:" GridPane.rowIndex="1" GridPane.columnIndex="0"
+                           style="-fx-font-weight: bold;"/>
+                    <TextField fx:id="partialAmountField" GridPane.rowIndex="1" GridPane.columnIndex="1"
+                               promptText="Ex: 25000" alignment="CENTER_RIGHT"/>
+                </GridPane>
+
+                <Label text="Description" style="-fx-font-weight: bold;"/>
+                <TextArea fx:id="descriptionArea" prefRowCount="3"
+                          promptText="Notes sur cette configuration de frais"/>
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 15; -fx-alignment: CENTER_RIGHT;">
+            <Button fx:id="saveButton" text="Appliquer"
+                    onAction="#handleSave"
+                    style="-fx-padding: 10 30; -fx-font-size: 12; -fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+            <Button fx:id="cancelButton" text="Annuler"
+                    onAction="#handleCancel"
+                    style="-fx-padding: 10 30; -fx-font-size: 12;"/>
+        </HBox>
+    </bottom>
+</BorderPane>

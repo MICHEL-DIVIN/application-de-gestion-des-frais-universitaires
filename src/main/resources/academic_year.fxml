@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane styleClass="root-pane" stylesheets="@css/academic_year.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.unipay.controller.AcademicYearController">
+
+    <!-- HEADER -->
+    <top>
+        <VBox spacing="8" styleClass="header-container" stylesheets="@css/academic_year.css">
+            <Label styleClass="header-title" text="Gestion des Années Académiques" />
+            <Label styleClass="header-subtitle" text="Créez, modifiez et gérez les années académiques" />
+        </VBox>
+    </top>
+
+    <!-- CENTER -->
+    <center>
+        <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" styleClass="scroll-pane" vbarPolicy="AS_NEEDED">
+            <content>
+                <SplitPane dividerPositions="0.35" styleClass="split-pane">
+
+                    <!-- LEFT: Liste des années académiques -->
+                    <VBox spacing="15" styleClass="section-container">
+                        <VBox.margin>
+                            <Insets bottom="15" left="15" right="7.5" top="15" />
+                        </VBox.margin>
+
+                        <Label styleClass="section-title" text="Années Académiques" />
+
+                        <TableView fx:id="yearsTable" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="nameColumn" prefWidth="120" text="Année" />
+                                <TableColumn fx:id="startDateColumn" prefWidth="100" text="Début" />
+                                <TableColumn fx:id="endDateColumn" prefWidth="100" text="Fin" />
+                                <TableColumn fx:id="statusColumn" prefWidth="100" text="Statut" />
+                                <TableColumn fx:id="actionsColumn" prefWidth="100" text="Actions" />
+                            </columns>
+                            <columnResizePolicy>
+                                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                            </columnResizePolicy>
+                        </TableView>
+
+                        <HBox alignment="CENTER_LEFT" spacing="10" styleClass="button-group">
+                            <Button fx:id="newYearButton" onAction="#createNewYear" text="+ Nouvelle" />
+                            <Button fx:id="editYearButton" disable="true" onAction="#editSelectedYear" styleClass="secondary-button" text="✏ Éditer" />
+                            <Button fx:id="deleteYearButton" disable="true" onAction="#deleteSelectedYear" styleClass="danger-button" text="🗑 Supprimer" />
+                        </HBox>
+
+                        <Separator />
+
+                        <HBox alignment="CENTER_LEFT" spacing="10" styleClass="button-group">
+                            <Button fx:id="closeYearButton" disable="true" onAction="#closeSelectedYear" styleClass="secondary-button" text="🔒 Clôturer" />
+                            <Button fx:id="initNextYearButton" disable="true" onAction="#initializeNextYear" styleClass="success-button" text="➡ Année suivante" />
+                        </HBox>
+                    </VBox>
+
+                    <!-- RIGHT: Détails de l'année sélectionnée -->
+                    <VBox spacing="15" styleClass="section-container">
+                        <VBox.margin>
+                            <Insets bottom="15" left="7.5" right="15" top="15" />
+                        </VBox.margin>
+
+                        <Label styleClass="section-title" text="Détails de l'année" />
+
+                        <!-- Details Grid -->
+                        <GridPane hgap="15" styleClass="grid-pane" vgap="12">
+                            <columnConstraints>
+                                <ColumnConstraints minWidth="120" prefWidth="140" />
+                                <ColumnConstraints hgrow="ALWAYS" />
+                            </columnConstraints>
+
+                            <Label styleClass="detail-label" text="Année:" GridPane.rowIndex="0" />
+                            <Label fx:id="selectedYearLabel" styleClass="detail-value" text="-" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                            <Label styleClass="detail-label" text="Statut:" GridPane.rowIndex="1" />
+                            <Label fx:id="statusLabel" styleClass="detail-value" text="-" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                            <Label styleClass="detail-label" text="Total des frais:" GridPane.rowIndex="2" />
+                            <Label fx:id="totalFeesLabel" styleClass="detail-value" text="-" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                            <Label styleClass="detail-label" text="Nombre de périodes:" GridPane.rowIndex="3" />
+                            <Label fx:id="periodCountLabel" styleClass="detail-value" text="0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                            <Label styleClass="detail-label" text="Nombre de congés:" GridPane.rowIndex="4" />
+                            <Label fx:id="holidayCountLabel" styleClass="detail-value" text="0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                            <rowConstraints>
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                            </rowConstraints>
+                        </GridPane>
+
+                        <TabPane fx:id="detailsTabPane" VBox.vgrow="ALWAYS">
+                            <!-- Tab: Périodes de paiement -->
+                            <Tab fx:id="periodsTab" closable="false" text="💳 Périodes">
+                                <VBox spacing="15">
+                                    <padding>
+                                        <Insets bottom="15" left="15" right="15" top="15" />
+                                    </padding>
+
+                                    <TableView fx:id="periodsTable" VBox.vgrow="ALWAYS">
+                                        <columns>
+                                            <TableColumn fx:id="periodNameColumn" prefWidth="150" text="Nom" />
+                                            <TableColumn fx:id="periodStartColumn" prefWidth="100" text="Début" />
+                                            <TableColumn fx:id="periodEndColumn" prefWidth="100" text="Fin" />
+                                            <TableColumn fx:id="periodFeeColumn" prefWidth="100" text="Montant" />
+                                            <TableColumn fx:id="periodDueColumn" prefWidth="100" text="Échéance" />
+                                        </columns>
+                                        <columnResizePolicy>
+                                            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                        </columnResizePolicy>
+                                    </TableView>
+
+                                    <HBox spacing="10" styleClass="button-group">
+                                        <Button fx:id="addPeriodButton" onAction="#addPaymentPeriod" text="+ Ajouter" />
+                                        <Button fx:id="editPeriodButton" onAction="#editPaymentPeriod" styleClass="secondary-button" text="✏ Éditer" />
+                                        <Button fx:id="deletePeriodButton" onAction="#deletePaymentPeriod" styleClass="danger-button" text="🗑 Supprimer" />
+                                    </HBox>
+                                </VBox>
+                            </Tab>
+
+                            <!-- Tab: Congés -->
+                            <Tab fx:id="holidaysTab" closable="false" text="🌴 Congés">
+                                <VBox spacing="15">
+                                    <padding>
+                                        <Insets bottom="15" left="15" right="15" top="15" />
+                                    </padding>
+
+                                    <TableView fx:id="holidaysTable" VBox.vgrow="ALWAYS">
+                                        <columns>
+                                            <TableColumn fx:id="holidayNameColumn" prefWidth="150" text="Nom" />
+                                            <TableColumn fx:id="holidayStartColumn" prefWidth="100" text="Début" />
+                                            <TableColumn fx:id="holidayEndColumn" prefWidth="100" text="Fin" />
+                                            <TableColumn fx:id="holidayTypeColumn" prefWidth="120" text="Type" />
+                                        </columns>
+                                        <columnResizePolicy>
+                                            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                        </columnResizePolicy>
+                                    </TableView>
+
+                                    <HBox spacing="10" styleClass="button-group">
+                                        <Button fx:id="addHolidayButton" onAction="#addHoliday" text="+ Ajouter" />
+                                        <Button fx:id="editHolidayButton" onAction="#editHoliday" styleClass="secondary-button" text="✏ Éditer" />
+                                        <Button fx:id="deleteHolidayButton" onAction="#deleteHoliday" styleClass="danger-button" text="🗑 Supprimer" />
+                                    </HBox>
+                                </VBox>
+                            </Tab>
+
+                            <!-- Tab: Calendrier -->
+                            <Tab fx:id="calendarTab" closable="false" text="📅 Calendrier">
+                                <VBox alignment="CENTER" spacing="15">
+                                    <padding>
+                                        <Insets bottom="40" left="40" right="40" top="40" />
+                                    </padding>
+
+                                    <Label style="-fx-font-size: 48px;" text="📅" />
+                                    <Label style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #636e72;" text="Vue calendrier" />
+                                    <Label style="-fx-font-size: 14px; -fx-text-fill: #b2bec3;" text="Fonctionnalité à implémenter prochainement" />
+                                </VBox>
+                            </Tab>
+                        </TabPane>
+                    </VBox>
+
+                </SplitPane>
+            </content>
+        </ScrollPane>
+    </center>
+
+    <!-- FOOTER -->
+    <bottom>
+        <HBox spacing="15" styleClass="footer-container">
+            <Label styleClass="footer-label status-ready" text="✓ Module prêt" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Label fx:id="statusInfoLabel" styleClass="footer-label" text="Sélectionnez une année pour voir les détails" />
+        </HBox>
+    </bottom>
+
+</BorderPane>

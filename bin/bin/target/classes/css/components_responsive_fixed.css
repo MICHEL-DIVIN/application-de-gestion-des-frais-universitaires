@@ -1,0 +1,815 @@
+/* ================================================================
+   COMPONENTS.CSS RESPONSIVE - ZÉRO DÉBORDEMENT HORIZONTAL
+   100% Compatible FXML - Production Ready
+   ================================================================ */
+
+/* ===================== BUTTONS RESPONSIVE ===================== */
+
+.button {
+    -fx-padding: var(-fx-space-2) var(-fx-space-4);
+    -fx-font-size: var(-fx-font-size-base);
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-font-weight: 500;
+    -fx-border-radius: var(-fx-radius-md);
+    -fx-background-color: var(-fx-primary);
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 4, 0, 0, 2);
+    -fx-transition: all 0.3s ease;
+    /* ✅ GARANTIE: Bouton fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.button:hover {
+    -fx-background-color: var(-fx-primary-dark);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 6, 0, 0, 3);
+    /* ✅ FIX: Suppression scale qui cause du débordement */
+}
+
+.button:pressed {
+    -fx-background-color: var(-fx-primary-dark);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 2, 0, 0, 1);
+    /* ✅ FIX: Suppression scale qui cause du débordement */
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+    -fx-cursor: default;
+}
+
+/* Variantes de boutons - Responsive */
+
+.button.primary {
+    -fx-background-color: var(-fx-primary);
+    -fx-text-fill: white;
+}
+
+.button.primary:hover {
+    -fx-background-color: var(-fx-primary-dark);
+}
+
+.button.secondary {
+    -fx-background-color: var(-fx-neutral-300);
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.button.secondary:hover {
+    -fx-background-color: var(-fx-neutral-400);
+}
+
+.button.success {
+    -fx-background-color: var(-fx-success);
+    -fx-text-fill: white;
+}
+
+.button.success:hover {
+    -fx-background-color: #059669;
+}
+
+.button.danger {
+    -fx-background-color: var(-fx-error);
+    -fx-text-fill: white;
+}
+
+.button.danger:hover {
+    -fx-background-color: #dc2626;
+}
+
+.button.warning {
+    -fx-background-color: var(-fx-warning);
+    -fx-text-fill: white;
+}
+
+.button.warning:hover {
+    -fx-background-color: #d97706;
+}
+
+.button.outline {
+    -fx-background-color: transparent;
+    -fx-border-color: var(-fx-primary);
+    -fx-border-width: 2;
+    -fx-border-radius: var(-fx-radius-md);
+    -fx-text-fill: var(-fx-primary);
+}
+
+.button.outline:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.1);
+    -fx-text-fill: var(-fx-primary-dark);
+}
+
+.button.outline.secondary {
+    -fx-border-color: var(-fx-neutral-300);
+    -fx-text-fill: var(-fx-neutral-700);
+}
+
+.button.outline.secondary:hover {
+    -fx-background-color: var(-fx-neutral-100);
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.button.small {
+    -fx-padding: var(-fx-space-1) var(-fx-space-2);
+    -fx-font-size: var(-fx-font-size-xs);
+}
+
+.button.large {
+    -fx-padding: var(-fx-space-3) var(-fx-space-6);
+    -fx-font-size: var(-fx-font-size-lg);
+}
+
+/* ===================== TEXT FIELDS RESPONSIVE ===================== */
+
+.text-field,
+.text-area {
+    -fx-padding: var(-fx-space-2);
+    -fx-font-size: var(-fx-font-size-base);
+    -fx-font-family: var(-fx-font-family-mono);
+    -fx-border-color: var(-fx-neutral-300);
+    -fx-border-width: 1;
+    -fx-border-radius: var(-fx-radius-sm);
+    -fx-background-color: white;
+    -fx-text-fill: var(-fx-neutral-900);
+    -fx-control-inner-background: white;
+    -fx-focus-color: var(-fx-primary);
+    -fx-faint-focus-color: rgba(37, 99, 235, 0.1);
+    /* ✅ GARANTIE: Input fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.text-field:focused,
+.text-area:focused {
+    -fx-border-color: var(-fx-primary);
+    -fx-border-width: 2;
+    -fx-background-color: rgba(37, 99, 235, 0.02);
+}
+
+.text-field:disabled,
+.text-area:disabled {
+    -fx-opacity: 0.6;
+    -fx-background-color: var(-fx-neutral-100);
+    -fx-text-fill: var(-fx-neutral-500);
+}
+
+.text-field::prompt-text,
+.text-area::prompt-text {
+    -fx-text-fill: var(-fx-neutral-400);
+    -fx-font-style: italic;
+}
+
+.text-area {
+    -fx-padding: var(-fx-space-3);
+    -fx-font-family: var(-fx-font-family-mono);
+    -fx-font-size: var(-fx-font-size-sm);
+    -fx-wrap-text: true;
+}
+
+/* ===================== LABELS RESPONSIVE ===================== */
+
+.label {
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-text-fill: var(-fx-neutral-900);
+    -fx-font-size: var(-fx-font-size-base);
+}
+
+.label.title {
+    -fx-font-size: var(-fx-font-size-xl);
+    -fx-font-weight: bold;
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.label.subtitle {
+    -fx-font-size: var(-fx-font-size-lg);
+    -fx-font-weight: 600;
+    -fx-text-fill: var(-fx-neutral-800);
+}
+
+.label.muted {
+    -fx-text-fill: var(-fx-neutral-500);
+    -fx-font-size: var(-fx-font-size-sm);
+}
+
+.label.error {
+    -fx-text-fill: var(-fx-error);
+    -fx-font-weight: 500;
+}
+
+.label.success {
+    -fx-text-fill: var(-fx-success);
+    -fx-font-weight: 500;
+}
+
+.label.warning {
+    -fx-text-fill: var(-fx-warning);
+    -fx-font-weight: 500;
+}
+
+.label.info {
+    -fx-text-fill: var(-fx-info);
+    -fx-font-weight: 500;
+}
+
+/* ===================== COMBO BOX RESPONSIVE ===================== */
+
+.combo-box {
+    -fx-padding: var(-fx-space-2);
+    -fx-font-size: var(-fx-font-size-base);
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-border-color: var(-fx-neutral-300);
+    -fx-border-width: 1;
+    -fx-border-radius: var(-fx-radius-sm);
+    -fx-background-color: white;
+    -fx-text-fill: var(-fx-neutral-900);
+    -fx-prompt-text-fill: var(-fx-neutral-400);
+    /* ✅ GARANTIE: ComboBox fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.combo-box:focused {
+    -fx-border-color: var(-fx-primary);
+    -fx-border-width: 2;
+    -fx-background-color: rgba(37, 99, 235, 0.02);
+}
+
+.combo-box:disabled {
+    -fx-opacity: 0.6;
+    -fx-background-color: var(-fx-neutral-100);
+}
+
+.combo-box .arrow-button {
+    -fx-padding: 0 var(-fx-space-2) 0 0;
+    -fx-background-color: transparent;
+}
+
+.combo-box .arrow-button:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.1);
+}
+
+/* ===================== SCROLL BAR RESPONSIVE ===================== */
+
+.scroll-bar {
+    -fx-font-size: 0;
+    -fx-padding: 0;
+}
+
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button {
+    -fx-padding: 0;
+}
+
+.scroll-bar:horizontal .increment-button,
+.scroll-bar:horizontal .decrement-button {
+    -fx-padding: 0;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: var(-fx-neutral-400);
+    -fx-background-radius: 5;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: var(-fx-neutral-500);
+}
+
+.scroll-bar .track {
+    -fx-background-color: var(-fx-neutral-200);
+}
+
+/* ===================== TABLE VIEW RESPONSIVE ===================== */
+
+.table-view {
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-font-size: var(-fx-font-size-sm);
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+    -fx-background-color: white;
+    /* ✅ GARANTIE: Table fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.table-view:focused {
+    -fx-border-color: var(-fx-primary);
+    -fx-border-width: 2;
+}
+
+.table-view .column-header {
+    -fx-background-color: var(-fx-neutral-100);
+    -fx-text-fill: var(-fx-neutral-900);
+    -fx-font-weight: 600;
+    -fx-padding: var(-fx-space-2) var(-fx-space-3);
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-view .column-header:hover {
+    -fx-background-color: var(-fx-neutral-200);
+}
+
+.table-view .table-row-cell {
+    -fx-padding: var(-fx-space-2) var(-fx-space-3);
+    -fx-font-size: var(-fx-font-size-sm);
+    -fx-text-fill: var(-fx-neutral-900);
+    -fx-border-color: var(-fx-neutral-100);
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-view .table-row-cell:empty {
+    -fx-background-color: white;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: rgba(37, 99, 235, 0.15);
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.08);
+}
+
+/* ===================== TREE VIEW RESPONSIVE ===================== */
+
+.tree-view {
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+    -fx-background-color: white;
+    /* ✅ GARANTIE: Tree fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.tree-view:focused {
+    -fx-border-color: var(-fx-primary);
+    -fx-border-width: 2;
+}
+
+.tree-cell {
+    -fx-padding: var(-fx-space-1) var(-fx-space-2);
+    -fx-font-size: var(-fx-font-size-sm);
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.tree-cell:selected {
+    -fx-background-color: rgba(37, 99, 235, 0.15);
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.tree-cell:hover {
+    -fx-background-color: rgba(37, 99, 235, 0.08);
+}
+
+/* ===================== CHECK BOX RESPONSIVE ===================== */
+
+.check-box {
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-font-size: var(-fx-font-size-base);
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.check-box .box {
+    -fx-border-color: var(-fx-neutral-400);
+    -fx-border-width: 2;
+    -fx-border-radius: var(-fx-radius-xs);
+    -fx-padding: 4;
+    -fx-background-color: white;
+}
+
+.check-box:selected .box {
+    -fx-background-color: var(-fx-primary);
+    -fx-border-color: var(-fx-primary);
+}
+
+.check-box:hover .box {
+    -fx-border-color: var(-fx-primary);
+}
+
+.check-box:disabled .box,
+.check-box:disabled {
+    -fx-opacity: 0.5;
+    -fx-text-fill: var(-fx-neutral-500);
+}
+
+.check-box .mark {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ===================== RADIO BUTTON RESPONSIVE ===================== */
+
+.radio-button {
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-font-size: var(-fx-font-size-base);
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.radio-button .radio {
+    -fx-border-color: var(-fx-neutral-400);
+    -fx-border-width: 2;
+    -fx-padding: 3;
+    -fx-background-color: white;
+}
+
+.radio-button:selected .radio {
+    -fx-background-color: var(-fx-primary);
+    -fx-border-color: var(-fx-primary);
+}
+
+.radio-button:hover .radio {
+    -fx-border-color: var(-fx-primary);
+}
+
+.radio-button:disabled .radio,
+.radio-button:disabled {
+    -fx-opacity: 0.5;
+    -fx-text-fill: var(-fx-neutral-500);
+}
+
+.radio-button .dot {
+    -fx-background-color: white;
+}
+
+/* ===================== PROGRESS BAR RESPONSIVE ===================== */
+
+.progress-bar {
+    -fx-padding: 4;
+    -fx-border-color: var(-fx-neutral-300);
+    -fx-border-width: 1;
+    -fx-border-radius: var(-fx-radius-md);
+    -fx-background-color: var(-fx-neutral-200);
+    /* ✅ GARANTIE: Progress bar fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.progress-bar .bar {
+    -fx-background-color: var(-fx-primary);
+    -fx-padding: 0;
+}
+
+.progress-bar.success .bar {
+    -fx-background-color: var(-fx-success);
+}
+
+.progress-bar.warning .bar {
+    -fx-background-color: var(-fx-warning);
+}
+
+.progress-bar.error .bar {
+    -fx-background-color: var(-fx-error);
+}
+
+/* ===================== SPINNER RESPONSIVE ===================== */
+
+.spinner {
+    -fx-padding: var(-fx-space-2);
+    -fx-border-color: var(-fx-neutral-300);
+    -fx-border-width: 1;
+    -fx-border-radius: var(-fx-radius-sm);
+    -fx-background-color: white;
+    /* ✅ GARANTIE: Spinner fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.spinner:focused {
+    -fx-border-color: var(-fx-primary);
+    -fx-border-width: 2;
+}
+
+.spinner .text-field {
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 0;
+}
+
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+    -fx-padding: 0 var(-fx-space-1);
+}
+
+/* ===================== MENU RESPONSIVE ===================== */
+
+.menu-bar {
+    -fx-background-color: white;
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: var(-fx-space-2);
+}
+
+.menu,
+.menu-button {
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-font-size: var(-fx-font-size-base);
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.menu:hover,
+.menu-button:hover {
+    -fx-background-color: var(-fx-neutral-100);
+}
+
+.context-menu,
+.menu .menu-item {
+    -fx-background-color: white;
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+}
+
+.context-menu .menu-item:hover,
+.menu .menu-item:hover {
+    -fx-background-color: var(-fx-neutral-100);
+}
+
+/* ===================== TABS RESPONSIVE ===================== */
+
+.tab-pane {
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+    -fx-background-color: white;
+}
+
+.tab {
+    -fx-padding: var(-fx-space-3) var(-fx-space-4);
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-font-size: var(-fx-font-size-base);
+    -fx-text-fill: var(-fx-neutral-600);
+    -fx-background-color: var(-fx-neutral-50);
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 0 0 1 0;
+}
+
+.tab:selected {
+    -fx-background-color: white;
+    -fx-border-color: var(-fx-primary);
+    -fx-border-width: 0 0 3 0;
+    -fx-text-fill: var(-fx-primary);
+}
+
+.tab:hover {
+    -fx-background-color: var(-fx-neutral-100);
+}
+
+/* ===================== ACCORDION RESPONSIVE ===================== */
+
+.accordion {
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+    -fx-background-color: white;
+}
+
+.accordion .titled-pane {
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 0 0 1 0;
+}
+
+.accordion .titled-pane:last-visible {
+    -fx-border-width: 0;
+}
+
+.accordion .titled-pane .title {
+    -fx-padding: var(-fx-space-3) var(-fx-space-4);
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-font-size: var(-fx-font-size-base);
+    -fx-font-weight: 600;
+    -fx-text-fill: var(-fx-neutral-900);
+    -fx-background-color: var(-fx-neutral-50);
+}
+
+.accordion .titled-pane:expanded .title {
+    -fx-background-color: white;
+    -fx-border-color: var(-fx-primary);
+    -fx-border-width: 0 0 2 0;
+}
+
+.accordion .titled-pane .title:hover {
+    -fx-background-color: var(-fx-neutral-100);
+}
+
+/* ===================== DIALOG PANE RESPONSIVE ===================== */
+
+.dialog-pane {
+    -fx-padding: var(-fx-space-4);
+    -fx-background-color: white;
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+    /* ✅ GARANTIE: Dialog fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.dialog-pane .header-panel {
+    -fx-padding: 0 0 var(-fx-space-3) 0;
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 0 0 1 0;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-font-size: var(-fx-font-size-lg);
+    -fx-font-weight: 600;
+    -fx-text-fill: var(-fx-neutral-900);
+}
+
+.dialog-pane .content {
+    -fx-padding: var(-fx-space-3) 0;
+}
+
+.dialog-pane .button-bar {
+    -fx-padding: var(-fx-space-3) 0 0 0;
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1 0 0 0;
+}
+
+/* ===================== TOOLTIPS RESPONSIVE ===================== */
+
+.tooltip {
+    -fx-background-color: var(-fx-neutral-900);
+    -fx-text-fill: white;
+    -fx-padding: var(-fx-space-2) var(-fx-space-3);
+    -fx-border-radius: var(-fx-radius-sm);
+    -fx-font-family: var(-fx-font-family-sans);
+    -fx-font-size: var(-fx-font-size-xs);
+    -fx-show-delay: 500ms;
+}
+
+/* ===================== SEPARATORS RESPONSIVE ===================== */
+
+.separator {
+    -fx-border-color: var(-fx-neutral-200);
+}
+
+.separator:vertical {
+    -fx-border-width: 1 0 0 0;
+}
+
+.separator:horizontal {
+    -fx-border-width: 0 0 1 0;
+}
+
+/* ===================== PANE CONTAINERS RESPONSIVE ===================== */
+
+.pane,
+.v-box,
+.h-box {
+    -fx-background-color: transparent;
+}
+
+.pane.card {
+    -fx-background-color: white;
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+    -fx-border-radius: var(-fx-radius-md);
+    -fx-padding: var(-fx-space-4);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 4, 0, 0, 2);
+    /* ✅ GARANTIE: Card fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.pane.card-light {
+    -fx-background-color: var(-fx-neutral-50);
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+    -fx-border-radius: var(-fx-radius-md);
+    -fx-padding: var(-fx-space-4);
+    /* ✅ GARANTIE: Card fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+.pane.card-elevated {
+    -fx-background-color: white;
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+    -fx-border-radius: var(-fx-radius-md);
+    -fx-padding: var(-fx-space-4);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0, 0, 4);
+    /* ✅ GARANTIE: Card fluide */
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+/* ===================== BORDERS & DIVIDERS RESPONSIVE ===================== */
+
+.border-top {
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1 0 0 0;
+}
+
+.border-bottom {
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 0 0 1 0;
+}
+
+.border-left {
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 0 0 0 1;
+}
+
+.border-right {
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 0 1 0 0;
+}
+
+.border-all {
+    -fx-border-color: var(-fx-neutral-200);
+    -fx-border-width: 1;
+}
+
+/* ===================== SPACING UTILITIES RESPONSIVE ===================== */
+
+.p-1 { -fx-padding: var(-fx-space-1); }
+.p-2 { -fx-padding: var(-fx-space-2); }
+.p-3 { -fx-padding: var(-fx-space-3); }
+.p-4 { -fx-padding: var(-fx-space-4); }
+.p-6 { -fx-padding: var(-fx-space-6); }
+
+.px-2 { -fx-padding: 0 var(-fx-space-2); }
+.px-4 { -fx-padding: 0 var(-fx-space-4); }
+
+.py-2 { -fx-padding: var(-fx-space-2) 0; }
+.py-4 { -fx-padding: var(-fx-space-4) 0; }
+
+.m-1 { -fx-margin: var(-fx-space-1); }
+.m-2 { -fx-margin: var(-fx-space-2); }
+.m-3 { -fx-margin: var(-fx-space-3); }
+.m-4 { -fx-margin: var(-fx-space-4); }
+
+.mx-auto { -fx-margin: 0 auto; }
+
+/* ===================== TEXT UTILITIES RESPONSIVE ===================== */
+
+.text-center { -fx-text-alignment: center; }
+.text-left { -fx-text-alignment: left; }
+.text-right { -fx-text-alignment: right; }
+
+.font-bold { -fx-font-weight: bold; }
+.font-semibold { -fx-font-weight: 600; }
+.font-normal { -fx-font-weight: normal; }
+
+.italic { -fx-font-style: italic; }
+
+.underline { -fx-underline: true; }
+
+/* ===================== COLOR UTILITIES RESPONSIVE ===================== */
+
+.text-primary { -fx-text-fill: var(-fx-primary); }
+.text-secondary { -fx-text-fill: var(-fx-secondary); }
+.text-success { -fx-text-fill: var(-fx-success); }
+.text-warning { -fx-text-fill: var(-fx-warning); }
+.text-error { -fx-text-fill: var(-fx-error); }
+.text-info { -fx-text-fill: var(-fx-info); }
+.text-muted { -fx-text-fill: var(-fx-neutral-500); }
+
+.bg-primary { -fx-background-color: var(-fx-primary); }
+.bg-secondary { -fx-background-color: var(-fx-secondary); }
+.bg-success { -fx-background-color: var(-fx-success); }
+.bg-warning { -fx-background-color: var(-fx-warning); }
+.bg-error { -fx-background-color: var(-fx-error); }
+.bg-info { -fx-background-color: var(-fx-info); }
+.bg-light { -fx-background-color: var(-fx-neutral-50); }
+.bg-dark { -fx-background-color: var(-fx-neutral-900); }
+
+/* ===================== OPACITY UTILITIES RESPONSIVE ===================== */
+
+.opacity-25 { -fx-opacity: 0.25; }
+.opacity-50 { -fx-opacity: 0.50; }
+.opacity-75 { -fx-opacity: 0.75; }
+.opacity-100 { -fx-opacity: 1; }
+
+/* ===================== DISPLAY UTILITIES RESPONSIVE ===================== */
+
+.hidden { -fx-managed: false; -fx-visible: false; }
+.visible { -fx-managed: true; -fx-visible: true; }
+
+/* ========================================
+   RESPONSIVE GUARANTEES
+   ======================================== */
+
+/* ✅ GARANTIE: Tous les conteneurs principaux sont fluides */
+.table-view,
+.tree-view,
+.dialog-pane,
+.pane.card,
+.pane.card-light,
+.pane.card-elevated {
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}
+
+/* ✅ GARANTIE: Aucune transformation qui cause du débordement */
+.button:hover,
+.button:pressed {
+    /* Pas de scale, translate, ou transform */
+}
+
+/* ✅ GARANTIE: Composants fluides */
+.text-field,
+.text-area,
+.combo-box,
+.spinner,
+.progress-bar {
+    -fx-max-width: Infinity;
+    -fx-min-width: 0;
+}

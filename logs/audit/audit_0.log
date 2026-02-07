@@ -1,0 +1,43 @@
+[2026-01-20 09:18:01] [SEVERE] [AuditLog] SYSTEM_ERROR: Component=STARTUP | Error=java.lang.Exception | Message=System initialized successfully
+[2026-01-20 09:18:02] [INFO] [AuditLog] USER: SYSTEM | ACTION: USER_REGISTRATION | DETAILS: Nouvel utilisateur créé: john_doe
+[2026-01-20 09:18:02] [INFO] [AuditLog] RESOURCE_ACCESS: User=1 | Resource=/student/1 | Operation=READ
+[2026-01-20 09:18:02] [INFO] [AuditLog] DATA_CHANGE: User=1 | Table=student | RecordID=1 | Old=firstName=Jean, email=jean@old.com | New=firstName=Jean, email=new@example.com
+[2026-01-20 09:18:02] [INFO] [AuditLog] USER: 1 | ACTION: BULK_UPDATE | DETAILS: Traitement de 5 étudiants
+[2026-01-20 09:18:02] [INFO] [AuditLog] BACKUP: Operation=MANUAL_BACKUP | Status=FAILED | File=Base de données non trouvée: unipay.db | Time=2026-01-20 09:18:02
+[2026-01-20 09:23:01] [SEVERE] [AuditLog] SYSTEM_ERROR: Component=STARTUP | Error=java.lang.Exception | Message=System initialized successfully
+[2026-01-20 09:23:02] [INFO] [AuditLog] USER: SYSTEM | ACTION: USER_REGISTRATION | DETAILS: Nouvel utilisateur créé: john_doe
+[2026-01-20 09:23:02] [INFO] [AuditLog] RESOURCE_ACCESS: User=1 | Resource=/student/1 | Operation=READ
+[2026-01-20 09:23:02] [INFO] [AuditLog] DATA_CHANGE: User=1 | Table=student | RecordID=1 | Old=firstName=Jean, email=jean@old.com | New=firstName=Jean, email=new@example.com
+[2026-01-20 09:23:02] [INFO] [AuditLog] USER: 1 | ACTION: BULK_UPDATE | DETAILS: Traitement de 5 étudiants
+[2026-01-20 09:23:02] [INFO] [AuditLog] BACKUP: Operation=MANUAL_BACKUP | Status=FAILED | File=Base de données non trouvée: unipay.db | Time=2026-01-20 09:23:02
+[2026-01-20 09:27:02] [SEVERE] [AuditLog] SYSTEM_ERROR: Component=STARTUP | Error=java.lang.Exception | Message=System initialized successfully
+[2026-01-20 09:27:02] [INFO] [AuditLog] USER: SYSTEM | ACTION: USER_REGISTRATION | DETAILS: Nouvel utilisateur créé: john_doe
+[2026-01-20 09:27:02] [INFO] [AuditLog] RESOURCE_ACCESS: User=1 | Resource=/student/1 | Operation=READ
+[2026-01-20 09:27:02] [INFO] [AuditLog] DATA_CHANGE: User=1 | Table=student | RecordID=1 | Old=firstName=Jean, email=jean@old.com | New=firstName=Jean, email=new@example.com
+[2026-01-20 09:27:02] [INFO] [AuditLog] USER: 1 | ACTION: BULK_UPDATE | DETAILS: Traitement de 5 étudiants
+[2026-01-20 09:27:02] [INFO] [AuditLog] BACKUP: Operation=MANUAL_BACKUP | Status=FAILED | File=Base de données non trouvée: unipay.db | Time=2026-01-20 09:27:02
+[2026-01-20 09:32:22] [SEVERE] [AuditLog] SYSTEM_ERROR: Component=STARTUP | Error=java.lang.Exception | Message=System initialized successfully
+[2026-01-20 09:32:23] [INFO] [AuditLog] USER: SYSTEM | ACTION: USER_REGISTRATION | DETAILS: Nouvel utilisateur créé: john_doe
+[2026-01-20 09:32:23] [INFO] [AuditLog] RESOURCE_ACCESS: User=1 | Resource=/student/1 | Operation=READ
+[2026-01-20 09:32:23] [INFO] [AuditLog] DATA_CHANGE: User=1 | Table=student | RecordID=1 | Old=firstName=Jean, email=jean@old.com | New=firstName=Jean, email=new@example.com
+[2026-01-20 09:32:23] [INFO] [AuditLog] USER: 1 | ACTION: BULK_UPDATE | DETAILS: Traitement de 5 étudiants
+[2026-01-20 09:32:23] [INFO] [AuditLog] BACKUP: Operation=MANUAL_BACKUP | Status=FAILED | File=Base de données non trouvée: unipay.db | Time=2026-01-20 09:32:23
+[2026-01-20 11:24:44] [SEVERE] [AuditLog] SYSTEM_ERROR: Component=STARTUP | Error=java.lang.Exception | Message=System initialized successfully
+[2026-01-20 11:24:44] [INFO] [AuditLog] USER: SYSTEM | ACTION: USER_REGISTRATION | DETAILS: Nouvel utilisateur créé: john_doe
+[2026-01-20 11:24:44] [INFO] [AuditLog] RESOURCE_ACCESS: User=1 | Resource=/student/1 | Operation=READ
+[2026-01-20 11:24:45] [INFO] [AuditLog] DATA_CHANGE: User=1 | Table=student | RecordID=1 | Old=firstName=Jean, email=jean@old.com | New=firstName=Jean, email=new@example.com
+[2026-01-20 11:24:45] [INFO] [AuditLog] USER: 1 | ACTION: BULK_UPDATE | DETAILS: Traitement de 5 étudiants
+[2026-01-20 11:24:45] [INFO] [AuditLog] BACKUP: Operation=MANUAL_BACKUP | Status=FAILED | File=Base de données non trouvée: unipay.db | Time=2026-01-20 11:24:45
+[2026-01-20 11:25:34] [SEVERE] [AuditLog] SYSTEM_ERROR: Component=STARTUP | Error=java.lang.Exception | Message=System initialized successfully
+[2026-01-20 11:25:34] [INFO] [AuditLog] USER: SYSTEM | ACTION: USER_REGISTRATION | DETAILS: Nouvel utilisateur créé: john_doe
+[2026-01-20 11:25:34] [INFO] [AuditLog] RESOURCE_ACCESS: User=1 | Resource=/student/1 | Operation=READ
+[2026-01-20 11:25:34] [INFO] [AuditLog] DATA_CHANGE: User=1 | Table=student | RecordID=1 | Old=firstName=Jean, email=jean@old.com | New=firstName=Jean, email=new@example.com
+[2026-01-20 11:25:34] [INFO] [AuditLog] USER: 1 | ACTION: BULK_UPDATE | DETAILS: Traitement de 5 étudiants
+[2026-01-20 11:25:34] [INFO] [AuditLog] BACKUP: Operation=MANUAL_BACKUP | Status=FAILED | File=Base de données non trouvée: unipay.db | Time=2026-01-20 11:25:34
+[2026-01-20 11:27:05] [SEVERE] [AuditLog] SYSTEM_ERROR: Component=STARTUP | Error=java.lang.Exception | Message=System initialized successfully
+[2026-01-20 11:27:06] [INFO] [AuditLog] USER: SYSTEM | ACTION: USER_REGISTRATION | DETAILS: Nouvel utilisateur créé: john_doe
+[2026-01-20 11:27:06] [INFO] [AuditLog] RESOURCE_ACCESS: User=1 | Resource=/student/1 | Operation=READ
+[2026-01-20 11:27:06] [INFO] [AuditLog] DATA_CHANGE: User=1 | Table=student | RecordID=1 | Old=firstName=Jean, email=jean@old.com | New=firstName=Jean, email=new@example.com
+[2026-01-20 11:27:06] [INFO] [AuditLog] USER: 1 | ACTION: BULK_UPDATE | DETAILS: Traitement de 5 étudiants
+[2026-01-20 11:27:06] [INFO] [AuditLog] BACKUP: Operation=MANUAL_BACKUP | Status=FAILED | File=Base de données non trouvée: unipay.db | Time=2026-01-20 11:27:06
+[2026-02-07 10:07:01] [INFO] [AuditLog] BACKUP: Operation=MANUAL_BACKUP | Status=FAILED | File=Base de données non trouvée: unipay.db | Time=2026-02-07 10:07:01

@@ -1,0 +1,267 @@
+/* ========================================
+   UniPayGestion - Edit Student Dialog CSS
+   Style cohérent avec le Dashboard
+   ======================================== */
+
+/* ========================================
+   ROOT & BACKGROUND
+   ======================================== */
+
+.border-pane {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 30, 0, 0, 10);
+}
+
+/* ========================================
+   HEADER SECTION
+   ======================================== */
+
+.border-pane > .top > .vbox {
+    -fx-background-color: linear-gradient(to right, #667eea 0%, #764ba2 100%);
+    -fx-background-radius: 20 20 0 0;
+    -fx-padding: 20 25;
+}
+
+.border-pane > .top .label {
+    -fx-text-fill: #ffffff;
+}
+
+#titleLabel {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 3, 0, 0, 1);
+}
+
+.border-pane > .top .label:not(#titleLabel) {
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(255, 255, 255, 0.9);
+}
+
+/* ========================================
+   FORM SECTION
+   ======================================== */
+
+.border-pane > .center {
+    -fx-background-color: #ffffff;
+}
+
+.border-pane > .center .vbox {
+    -fx-background-color: #ffffff;
+}
+
+/* Labels */
+.border-pane .grid-pane .label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #2d3436;
+    -fx-padding: 0 0 0 5;
+}
+
+/* Text Fields */
+.border-pane .text-field {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 10;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2d3436;
+    -fx-prompt-text-fill: #b2bec3;
+    -fx-padding: 12 15;
+    -fx-border-color: transparent;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+}
+
+.border-pane .text-field:hover {
+    -fx-background-color: #ffffff;
+    -fx-border-color: rgba(102, 126, 234, 0.3);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.15), 8, 0, 0, 2);
+}
+
+.border-pane .text-field:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #667eea;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 12, 0, 0, 3);
+}
+
+/* Disabled Text Fields */
+.border-pane .text-field:disabled {
+    -fx-background-color: #e9ecef;
+    -fx-text-fill: #636e72;
+    -fx-opacity: 1.0;
+}
+
+/* ComboBox */
+.border-pane .combo-box {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 10;
+    -fx-font-size: 14px;
+    -fx-border-color: transparent;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+}
+
+.border-pane .combo-box:hover {
+    -fx-background-color: #ffffff;
+    -fx-border-color: rgba(102, 126, 234, 0.3);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.15), 8, 0, 0, 2);
+}
+
+.border-pane .combo-box:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #667eea;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 12, 0, 0, 3);
+}
+
+.border-pane .combo-box .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2d3436;
+    -fx-padding: 10 15;
+}
+
+.border-pane .combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.border-pane .combo-box .arrow {
+    -fx-background-color: #636e72;
+}
+
+/* ComboBox Popup */
+.combo-box-popup .list-view {
+    -fx-background-color: white;
+    -fx-border-color: #e9ecef;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 20, 0, 0, 5);
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2d3436;
+    -fx-padding: 10 15;
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.1);
+}
+
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: rgba(102, 126, 234, 0.2);
+    -fx-text-fill: #2d3436;
+}
+
+/* Error Label */
+#errorLabel {
+    -fx-font-size: 13px;
+    -fx-text-fill: #ff4757;
+    -fx-font-weight: 500;
+    -fx-padding: 8 5 0 5;
+}
+
+/* ========================================
+   FOOTER BUTTONS
+   ======================================== */
+
+.border-pane > .bottom {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 0 0 20 20;
+    -fx-border-color: #e9ecef;
+    -fx-border-width: 1 0 0 0;
+}
+
+.border-pane > .bottom .hbox {
+    -fx-padding: 15 25;
+}
+
+/* Save Button (Primary) */
+#saveButton {
+    -fx-background-color: linear-gradient(to bottom right, #FF6B6B 0%, #FF8E53 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 12 30;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.4), 12, 0, 0, 4);
+    -fx-border-width: 0;
+}
+
+#saveButton:hover {
+    -fx-background-color: linear-gradient(to bottom right, #ff5252 0%, #ff7043 100%);
+    -fx-effect: dropshadow(gaussian, rgba(255, 107, 107, 0.6), 15, 0, 0, 6);
+    -fx-scale-y: 1.02;
+    -fx-scale-x: 1.02;
+}
+
+#saveButton:pressed {
+    -fx-scale-y: 0.98;
+    -fx-scale-x: 0.98;
+}
+
+/* Cancel Button (Secondary) */
+#cancelButton {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #636e72;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 12 30;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-border-color: #dfe6e9;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 2);
+}
+
+#cancelButton:hover {
+    -fx-background-color: #f8f9fa;
+    -fx-text-fill: #2d3436;
+    -fx-border-color: #b2bec3;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 10, 0, 0, 3);
+}
+
+#cancelButton:pressed {
+    -fx-scale-y: 0.98;
+    -fx-scale-x: 0.98;
+}
+
+/* ========================================
+   GRID PANE STYLING
+   ======================================== */
+
+.border-pane .grid-pane {
+    -fx-hgap: 15;
+    -fx-vgap: 12;
+}
+
+/* ========================================
+   ANIMATIONS & TRANSITIONS
+   ======================================== */
+
+.border-pane .text-field,
+.border-pane .combo-box,
+.border-pane .button {
+    -fx-transition: all 0.2s ease;
+}
+
+/* ========================================
+   RESPONSIVE ADJUSTMENTS
+   ======================================== */
+
+@media (max-width: 600px) {
+    #titleLabel {
+        -fx-font-size: 18px;
+    }
+
+    .border-pane .text-field,
+    .border-pane .combo-box {
+        -fx-font-size: 13px;
+    }
+
+    #saveButton,
+    #cancelButton {
+        -fx-padding: 10 24;
+        -fx-font-size: 13px;
+    }
+}
